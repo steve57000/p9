@@ -4,6 +4,8 @@
 from __future__ import annotations
 
 import json
+import os
+import shutil
 import subprocess
 from pathlib import Path
 
@@ -40,6 +42,43 @@ def fr_number(value, decimals=0):
         return "—"
     formatted = f"{value:,.{decimals}f}"
     return formatted.replace(",", " ").replace(".", ",")
+
+
+def find_soffice():
+    """Find LibreOffice on PATH or in its usual Windows installation folders."""
+    configured = os.environ.get("SOFFICE_PATH")
+    candidates = []
+    if configured:
+        candidates.append(Path(configured).expanduser())
+
+    for command in ("soffice", "soffice.exe", "soffice.com"):
+        resolved = shutil.which(command)
+        if resolved:
+            candidates.append(Path(resolved))
+
+    if os.name == "nt":
+        for variable in ("ProgramFiles", "ProgramFiles(x86)", "ProgramW6432"):
+            root = os.environ.get(variable)
+            if not root:
+                continue
+            program_files = Path(root)
+            candidates.extend(program_files.glob("LibreOffice*/program/soffice.exe"))
+
+        local_app_data = os.environ.get("LOCALAPPDATA")
+        if local_app_data:
+            candidates.extend(
+                (Path(local_app_data) / "Programs").glob("LibreOffice*/program/soffice.exe")
+            )
+
+    for candidate in candidates:
+        if candidate.is_file():
+            return str(candidate)
+
+    raise FileNotFoundError(
+        "LibreOffice est installé mais son exécutable est introuvable. "
+        "Ajoutez son dossier 'program' au PATH ou définissez SOFFICE_PATH, "
+        "par exemple C:\\Program Files\\LibreOffice\\program\\soffice.exe."
+    )
 
 
 def euro(value, decimals=0):
@@ -516,7 +555,7 @@ def main():
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     build_report(data)
     result = subprocess.run(
-        ["soffice", "--headless", "--convert-to", "pdf", "--outdir", str(OUT), str(DOCX_PATH)],
+        [find_soffice(), "--headless", "--convert-to", "pdf", "--outdir", str(OUT), str(DOCX_PATH)],
         check=True,
         capture_output=True,
         text=True,

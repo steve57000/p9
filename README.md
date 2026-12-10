@@ -20,7 +20,14 @@ python scripts/prepare_data.py
 python scripts/build_report.py
 ```
 
-La génération du PDF requiert aussi LibreOffice (`soffice`) installé sur la machine.
+La génération du PDF requiert aussi LibreOffice. Le script détecte automatiquement son emplacement habituel sous Windows et cherche `soffice` dans le `PATH`.
+
+Si LibreOffice est installé dans un autre dossier, indique son exécutable avant de lancer le script :
+
+```powershell
+$env:SOFFICE_PATH = "C:\Program Files\LibreOffice\program\soffice.exe"
+python scripts/build_report.py
+```
 
 Le script lit `data/source/Bottleneck.db`, garde les mois du 1er octobre 2022 au 30 septembre 2023 et produit les tables de faits, les dimensions date et produit, puis les données du tableau de bord.
 
