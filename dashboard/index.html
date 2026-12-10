@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bottleneck — Performance commerciale</title>
+  <style>
+    :root {
+      --ink: #25201e;
+      --muted: #716762;
+      --wine: #8f1837;
+      --wine-dark: #681127;
+      --clay: #bd644c;
+      --gold: #d7a85a;
+      --paper: #f5f1eb;
+      --card: #fffdfa;
+      --line: #e6ddd3;
+      --soft: #efe7df;
+      --green: #2e7158;
+      --red: #a63b3b;
+      --shadow: 0 10px 28px rgba(44, 29, 24, .07);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-width: 320px; background: var(--paper); }
+    button, select, input { font: inherit; }
+    .shell { max-width: 1440px; margin: 0 auto; padding: 28px 34px 46px; }
+    .hero { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; padding: 8px 0 24px; }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .mark { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; color: white; font-weight: 800; background: var(--wine); box-shadow: inset -7px -6px 0 rgba(0,0,0,.12); letter-spacing: -.05em; }
+    .brand-name { font: 800 17px/1.1 Georgia, serif; letter-spacing: .03em; }
+    .brand-kicker { color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: .18em; margin-top: 5px; }
+    .hero-title { margin-top: 22px; }
+    h1 { font: 700 clamp(28px, 3.2vw, 42px)/1.08 Georgia, serif; margin: 0; letter-spacing: -.03em; }
+    .subtitle { color: var(--muted); margin: 10px 0 0; font-size: 14px; }
+    .period-tag { flex: 0 0 auto; text-align: right; color: var(--muted); font-size: 12px; line-height: 1.65; }
+    .period-tag strong { display: block; color: var(--ink); font-size: 13px; }
+    .toolbar { position: sticky; top: 0; z-index: 4; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; border: 1px solid var(--line); background: rgba(255,253,250,.94); backdrop-filter: blur(12px); border-radius: 15px; padding: 12px 14px; box-shadow: 0 5px 16px rgba(44, 29, 24, .05); }
+    .nav { display: flex; flex-wrap: wrap; gap: 5px; }
+    .tab { cursor: pointer; border: 0; border-radius: 9px; padding: 9px 13px; color: var(--muted); background: transparent; font-size: 13px; font-weight: 650; transition: .18s ease; }
+    .tab:hover { color: var(--wine); background: var(--soft); }
+    .tab[aria-selected="true"] { color: white; background: var(--wine); box-shadow: 0 3px 8px rgba(143,24,55,.2); }
+    .filters { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .filter { border: 1px solid var(--line); color: var(--ink); background: #fff; border-radius: 8px; padding: 8px 10px; font-size: 12px; min-height: 36px; }
+    .filter-label { color: var(--muted); font-size: 11px; margin-right: -4px; }
+    main { padding-top: 22px; }
+    .page { display: none; animation: appear .28s ease both; }
+    .page.active { display: block; }
+    @keyframes appear { from { opacity: .35; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+    .page-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 18px; margin: 7px 0 18px; }
+    .page-head h2 { font: 700 25px/1.1 Georgia, serif; margin: 0; }
+    .page-head p { margin: 7px 0 0; color: var(--muted); font-size: 13px; }
+    .selection-note { color: var(--muted); font-size: 11px; text-align: right; }
+    .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 13px; margin-bottom: 15px; }
+    .kpi, .panel, .callout, .recommendation { background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
+    .kpi { padding: 17px 18px 16px; min-height: 104px; position: relative; overflow: hidden; }
+    .kpi::after { content: ""; position: absolute; right: -17px; top: -21px; width: 62px; height: 62px; border-radius: 50%; background: var(--soft); opacity: .8; }
+    .kpi-label { position: relative; z-index: 1; color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .kpi-value { position: relative; z-index: 1; font: 700 26px/1.2 Georgia, serif; margin-top: 10px; white-space: nowrap; }
+    .kpi-foot { color: var(--muted); font-size: 11px; margin-top: 3px; }
+    .grid-2 { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(300px, .9fr); gap: 14px; margin-bottom: 14px; }
+    .grid-equal { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 14px; }
+    .panel { padding: 18px; min-width: 0; }
+    .panel-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 13px; }
+    .panel h3 { font: 700 17px/1.2 Georgia, serif; margin: 0; }
+    .panel-sub { color: var(--muted); font-size: 11px; margin-top: 5px; line-height: 1.4; }
+    .chart { width: 100%; min-height: 230px; }
+    .chart svg { width: 100%; height: auto; overflow: visible; display: block; }
+    .chart-empty { display: grid; place-items: center; min-height: 220px; color: var(--muted); font-size: 13px; }
+    .legend { display: flex; flex-wrap: wrap; gap: 14px; color: var(--muted); font-size: 11px; margin-top: 3px; }
+    .legend span { display: inline-flex; gap: 6px; align-items: center; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+    .alert-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 14px 0; }
+    .callout { padding: 16px 17px; box-shadow: none; }
+    .callout-label { color: var(--wine); font-size: 10px; text-transform: uppercase; letter-spacing: .12em; font-weight: 800; }
+    .callout strong { display: block; font: 700 16px/1.25 Georgia, serif; margin: 8px 0 6px; }
+    .callout p { color: var(--muted); font-size: 12px; line-height: 1.5; margin: 0; }
+    .callout .number { color: var(--wine); font: 700 22px/1 Georgia, serif; }
+    .table-wrap { overflow: auto; max-height: 520px; border-radius: 9px; }
+    table { border-collapse: collapse; width: 100%; font-size: 12px; }
+    th { position: sticky; top: 0; z-index: 1; text-align: left; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; font-size: 10px; background: #f8f4ef; border-bottom: 1px solid var(--line); padding: 10px 9px; white-space: nowrap; }
+    td { padding: 10px 9px; border-bottom: 1px solid #eee8e2; vertical-align: middle; }
+    tr:last-child td { border-bottom: 0; }
+    td.num, th.num { text-align: right; white-space: nowrap; }
+    .product-name { font-weight: 650; min-width: 240px; }
+    .tag { display: inline-block; padding: 4px 7px; border-radius: 99px; background: var(--soft); color: var(--wine-dark); font-size: 10px; font-weight: 700; white-space: nowrap; }
+    .trend-up { color: var(--green); font-weight: 750; }
+    .trend-down { color: var(--red); font-weight: 750; }
+    .note { border-left: 3px solid var(--gold); padding: 10px 12px; background: #fbf7f0; border-radius: 0 8px 8px 0; color: #67584d; font-size: 11px; line-height: 1.5; }
+    .rec-list { display: grid; gap: 13px; }
+    .recommendation { display: grid; grid-template-columns: 58px minmax(0, 1fr) minmax(180px, .58fr); gap: 16px; padding: 19px; align-items: start; }
+    .rec-number { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: white; background: var(--wine); font: 700 17px Georgia, serif; }
+    .recommendation h3 { font: 700 18px/1.25 Georgia, serif; margin: 1px 0 8px; }
+    .recommendation p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.55; }
+    .rec-action { border-left: 1px solid var(--line); padding-left: 16px; }
+    .rec-action b { display: block; color: var(--wine); text-transform: uppercase; letter-spacing: .08em; font-size: 10px; margin-bottom: 7px; }
+    .rec-action span { color: var(--ink); font-size: 12px; line-height: 1.5; }
+    .source-note { margin: 18px 2px 0; color: var(--muted); font-size: 10px; line-height: 1.5; }
+    .table-controls { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 11px; }
+    .table-controls input { width: min(320px, 100%); }
+    .pill { border: 1px solid var(--line); padding: 5px 8px; color: var(--muted); border-radius: 999px; font-size: 10px; white-space: nowrap; }
+    .empty-state { padding: 22px; text-align: center; color: var(--muted); font-size: 13px; }
+    footer { border-top: 1px solid var(--line); margin-top: 26px; padding-top: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; color: var(--muted); font-size: 10px; }
+    @media (max-width: 960px) {
+      .shell { padding: 20px 20px 36px; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .recommendation { grid-template-columns: 50px 1fr; }
+      .rec-action { grid-column: 2; border-left: 0; border-top: 1px solid var(--line); padding: 12px 0 0; }
+    }
+    @media (max-width: 700px) {
+      .hero { align-items: flex-start; flex-direction: column; }
+      .period-tag { text-align: left; }
+      .toolbar { position: static; }
+      .filters { width: 100%; }
+      .filter { flex: 1 1 100px; }
+      .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+      .kpi { padding: 13px; min-height: 94px; }
+      .kpi-value { font-size: 21px; }
+      .alert-grid, .grid-equal { grid-template-columns: 1fr; }
+      .page-head { align-items: flex-start; flex-direction: column; }
+      .selection-note { text-align: left; }
+      .nav { width: 100%; overflow-x: auto; flex-wrap: nowrap; }
+      .tab { flex: 0 0 auto; }
+      .recommendation { padding: 15px; gap: 10px; }
+      .rec-number { width: 34px; height: 34px; }
+      .rec-action { grid-column: 1 / -1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <div>
+        <div class="brand"><div class="mark" aria-hidden="true">b.</div><div><div class="brand-name">BOTTLENECK</div><div class="brand-kicker">fine wine spirit</div></div></div>
+        <div class="hero-title">
+          <h1>Performance commerciale</h1>
+          <p class="subtitle">Une lecture claire des ventes, des marges, des achats et des promotions.</p>
+        </div>
+      </div>
+      <div class="period-tag"><strong>Vue de pilotage</strong><span>Octobre 2022 — septembre 2023</span><br><span id="product-count">871 références financières</span></div>
+    </header>
+
+    <div class="toolbar">
+      <nav class="nav" aria-label="Pages du tableau de bord">
+        <button class="tab" data-page="overview" aria-selected="true">Vue générale</button>
+        <button class="tab" data-page="products" aria-selected="false">Marchés & produits</button>
+        <button class="tab" data-page="pricing" aria-selected="false">Prix & stocks</button>
+        <button class="tab" data-page="promotions" aria-selected="false">Promotions</button>
+        <button class="tab" data-page="recommendations" aria-selected="false">Recommandations</button>
+      </nav>
+      <div class="filters" aria-label="Filtres communs">
+        <span class="filter-label">Période</span>
+        <select id="from-month" class="filter" aria-label="Mois de début"></select>
+        <span class="filter-label">à</span>
+        <select id="to-month" class="filter" aria-label="Mois de fin"></select>
+        <select id="segment-filter" class="filter" aria-label="Filtrer par segment"><option value="">Tous les segments</option></select>
+      </div>
+    </div>
+
+    <main>
+      <section id="page-overview" class="page active" aria-labelledby="title-overview">
+        <div class="page-head"><div><h2 id="title-overview">La performance en un regard</h2><p>Chiffre d’affaires estimé, contribution brute et dynamique mensuelle.</p></div><div class="selection-note" id="selection-overview"></div></div>
+        <div class="kpis">
+          <article class="kpi"><div class="kpi-label">CA enregistré</div><div class="kpi-value" id="kpi-revenue">—</div><div class="kpi-foot">prix réguliers et prix promotionnels</div></article>
+          <article class="kpi"><div class="kpi-label">Marge brute</div><div class="kpi-value" id="kpi-profit">—</div><div class="kpi-foot">avant les autres charges</div></article>
+          <article class="kpi"><div class="kpi-label">Taux de marge</div><div class="kpi-value" id="kpi-margin">—</div><div class="kpi-foot">marge brute / CA enregistré</div></article>
+          <article class="kpi"><div class="kpi-label">Unités vendues</div><div class="kpi-value" id="kpi-units">—</div><div class="kpi-foot" id="kpi-promo-share">dont promotions —</div></article>
+        </div>
+        <div class="grid-2">
+          <article class="panel"><div class="panel-head"><div><h3>CA et marge par mois</h3><div class="panel-sub">Les pics et replis deviennent visibles au fil de l’année.</div></div><span class="pill">€</span></div><div class="chart" id="overview-trend"></div><div class="legend"><span><i class="dot" style="background:#8f1837"></i>CA</span><span><i class="dot" style="background:#d7a85a"></i>Marge brute</span></div></article>
+          <article class="panel"><div class="panel-head"><div><h3>Contribution des segments</h3><div class="panel-sub">CA enregistré selon le filtre sélectionné.</div></div></div><div class="chart" id="overview-segments"></div></article>
+        </div>
+        <div class="alert-grid" id="overview-alerts"></div>
+        <div class="note">Le CA correspond aux prix enregistrés dans la base. La TVA n’est pas retraitée. La marge brute ne comprend ni frais logistiques, ni coûts marketing, ni autres charges.</div>
+      </section>
+
+      <section id="page-products" class="page" aria-labelledby="title-products">
+        <div class="page-head"><div><h2 id="title-products">Marchés & produits</h2><p>Repérez les segments qui portent le CA et les références qui créent le plus de marge.</p></div><div class="selection-note" id="selection-products"></div></div>
+        <div class="grid-2">
+          <article class="panel"><div class="panel-head"><div><h3>CA par segment</h3><div class="panel-sub">Les segments sans correspondance catalogue restent visibles.</div></div></div><div class="chart" id="product-segments"></div></article>
+          <article class="panel"><div class="panel-head"><div><h3>La gamme sans alcool</h3><div class="panel-sub">Premières ventes observées à partir de mai 2023.</div></div></div><div class="chart" id="non-alcohol-trend"></div><div class="note" id="non-alcohol-note"></div></article>
+        </div>
+        <article class="panel">
+          <div class="panel-head"><div><h3>Références les plus contributrices</h3><div class="panel-sub">Classement recalculé selon la période et le segment choisis.</div></div><span class="pill" id="product-total"></span></div>
+          <div class="table-controls"><input id="product-search" class="filter" type="search" placeholder="Rechercher une référence ou un SKU" aria-label="Rechercher une référence"><select id="product-sort" class="filter" aria-label="Trier les références"><option value="revenue-desc">CA décroissant</option><option value="revenue-asc">CA croissant · références ayant vendu</option><option value="profit-desc">Marge brute décroissante</option></select></div>
+          <div class="table-wrap" id="product-table"></div>
+        </article>
+      </section>
+
+      <section id="page-pricing" class="page" aria-labelledby="title-pricing">
+        <div class="page-head"><div><h2 id="title-pricing">Prix & stocks</h2><p>Suivez les évolutions de coût et les signaux de tension en stock.</p></div><div class="selection-note" id="selection-pricing"></div></div>
+        <div class="kpis">
+          <article class="kpi"><div class="kpi-label">Coût d’achat moyen</div><div class="kpi-value" id="kpi-cost-latest">—</div><div class="kpi-foot" id="kpi-cost-change">—</div></article>
+          <article class="kpi"><div class="kpi-label">Stock déclaré</div><div class="kpi-value" id="kpi-stock">—</div><div class="kpi-foot">dernière fin de mois dans la sélection</div></article>
+          <article class="kpi"><div class="kpi-label">Cas à surveiller</div><div class="kpi-value" id="kpi-stock-zero">—</div><div class="kpi-foot">stock final nul malgré des ventes dans le mois</div></article>
+          <article class="kpi"><div class="kpi-label">Couverture courte</div><div class="kpi-value" id="kpi-stock-cover">—</div><div class="kpi-foot">cas avec moins d’un mois de ventes en stock</div></article>
+        </div>
+        <div class="grid-equal">
+          <article class="panel"><div class="panel-head"><div><h3>Prix moyen par référence</h3><div class="panel-sub">Moyenne simple des SKU présents chaque mois; hausse du coût d’achat de référence.</div></div></div><div class="chart" id="price-trend"></div><div class="legend"><span><i class="dot" style="background:#8f1837"></i>Prix de vente</span><span><i class="dot" style="background:#d7a85a"></i>Prix d’achat</span></div></article>
+          <article class="panel"><div class="panel-head"><div><h3>Stock déclaré et ventes</h3><div class="panel-sub">Le stock est un instantané de fin de mois; la couverture est un signal indicatif.</div></div></div><div class="chart" id="stock-trend"></div></article>
+        </div>
+        <article class="panel"><div class="panel-head"><div><h3>Références avec stock final nul</h3><div class="panel-sub">Sélectionnez une référence pour examiner son historique dans le tableau de bord.</div></div></div><div class="table-wrap" id="stock-risk-table"></div></article>
+        <p class="source-note">Le stock observé couvre les références disposant d’une ligne dans la table Sales. La couverture stock / ventes ne remplace pas un calcul comptable de rotation basé sur le stock moyen.</p>
+      </section>
+
+      <section id="page-promotions" class="page" aria-labelledby="title-promotions">
+        <div class="page-head"><div><h2 id="title-promotions">Promotions</h2><p>Mesurez le poids des ventes remisées et leur contribution brute, sans confondre corrélation et effet causal.</p></div><div class="selection-note" id="selection-promotions"></div></div>
+        <div class="kpis">
+          <article class="kpi"><div class="kpi-label">Part des unités</div><div class="kpi-value" id="kpi-promo-units-share">—</div><div class="kpi-foot" id="kpi-promo-units">—</div></article>
+          <article class="kpi"><div class="kpi-label">CA promotionnel</div><div class="kpi-value" id="kpi-promo-revenue">—</div><div class="kpi-foot" id="kpi-promo-revenue-share">—</div></article>
+          <article class="kpi"><div class="kpi-label">Marge sur ventes remisées</div><div class="kpi-value" id="kpi-promo-margin">—</div><div class="kpi-foot" id="kpi-promo-gp">—</div></article>
+          <article class="kpi"><div class="kpi-label">Remise constatée</div><div class="kpi-value" id="kpi-discount">—</div><div class="kpi-foot" id="kpi-discount-value">—</div></article>
+        </div>
+        <div class="grid-equal">
+          <article class="panel"><div class="panel-head"><div><h3>Unités vendues en promotion</h3><div class="panel-sub">Événements de remise et volumes par mois.</div></div></div><div class="chart" id="promo-trend"></div></article>
+          <article class="panel"><div class="panel-head"><div><h3>Contribution par unité</h3><div class="panel-sub">Marge moyenne par unité régulière et promotionnelle.</div></div></div><div class="chart" id="promo-unit-profit"></div></article>
+        </div>
+        <article class="panel"><div class="panel-head"><div><h3>Campagnes observées</h3><div class="panel-sub">La base renseigne les prix et les quantités, sans dépense marketing ni groupe de contrôle.</div></div></div><div class="table-wrap" id="promo-table"></div></article>
+        <p class="source-note">Les indicateurs sont descriptifs. Un ROI de campagne ou une hausse incrémentale des ventes ne peuvent pas être établis sans budget, trafic, historique de référence comparable ou groupe témoin.</p>
+      </section>
+
+      <section id="page-recommendations" class="page" aria-labelledby="title-recommendations">
+        <div class="page-head"><div><h2 id="title-recommendations">Quatre décisions à mettre en mouvement</h2><p>Chaque action relie une observation à une décision et à une mesure de suivi.</p></div><div class="selection-note">Synthèse sur la période complète</div></div>
+        <div class="rec-list" id="recommendation-list"></div>
+        <article class="panel" style="margin-top:14px"><div class="panel-head"><div><h3>Récit de démonstration</h3><div class="panel-sub">Parcours conseillé pour la présentation avec Nicolas.</div></div></div>
+          <ol style="color:var(--muted);font-size:13px;line-height:1.75;padding-left:20px;margin:0">
+            <li>Commencer par le tableau de synthèse et faire choisir une période ou un segment.</li>
+            <li>Passer aux marchés pour montrer le poids des vins et le potentiel de la gamme sans alcool.</li>
+            <li>Ouvrir les prix et stocks pour expliquer l’évolution des coûts et les alertes de couverture.</li>
+            <li>Terminer par les promotions et expliciter pourquoi un test avec groupe témoin est nécessaire pour mesurer l’incrément.</li>
+          </ol>
+        </article>
+        <p class="source-note">Les recommandations utilisent des données mensuelles agrégées. Elles orientent des tests et des revues de portefeuille; elles ne remplacent pas une validation métier ou comptable.</p>
+      </section>
+    </main>
+
+    <footer><span>Bottleneck · Pilotage commercial</span><span>Source : base SQLite de la mission · périmètre : 01/10/2022–30/09/2023</span><span>Montants en euros, TVA non retraitée</span></footer>
+  </div>
+  <script src="data.js"></script>
+  <script>
+    (() => {
+      const DATA = window.BOTTLENECK_DATA;
+      if (!DATA) {
+        document.body.innerHTML = '<div style="font:16px sans-serif;padding:32px">Fichier de données absent. Lancez <code>python scripts/prepare_data.py</code>.</div>';
+        return;
+      }
+      const allFacts = DATA.facts;
+      const base = DATA.summary;
+      const months = base.monthly.map(row => row.month);
+      const euro = new Intl.NumberFormat('fr-FR', {style:'currency',currency:'EUR',maximumFractionDigits:0});
+      const euro2 = new Intl.NumberFormat('fr-FR', {style:'currency',currency:'EUR',maximumFractionDigits:2});
+      const integer = new Intl.NumberFormat('fr-FR', {maximumFractionDigits:0});
+      const pct = new Intl.NumberFormat('fr-FR', {style:'percent',maximumFractionDigits:1});
+      const $ = id => document.getElementById(id);
+      const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+      const monthName = key => {
+        const [year, month] = key.split('-').map(Number);
+        const names = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+        return names[month - 1] + ' ' + String(year).slice(2);
+      };
+      const sum = (rows, key) => rows.reduce((value, row) => value + (Number(row[key]) || 0), 0);
+      const avg = values => values.length ? values.reduce((a,b) => a+b,0) / values.length : 0;
+      const group = (rows, keyFn) => {
+        const map = new Map();
+        for (const row of rows) {
+          const key = keyFn(row);
+          if (!map.has(key)) map.set(key, []);
+          map.get(key).push(row);
+        }
+        return map;
+      };
+      const filtered = () => {
+        const from = $('from-month').value;
+        const to = $('to-month').value;
+        const segment = $('segment-filter').value;
+        return allFacts.filter(row => row.month >= from && row.month <= to && (!segment || row.segment === segment));
+      };
+      function populateFilters() {
+        const from = $('from-month');
+        const to = $('to-month');
+        for (const month of months) {
+          const label = monthName(month);
+          from.add(new Option(label, month));
+          to.add(new Option(label, month));
+        }
+        from.value = months[0];
+        to.value = months[months.length - 1];
+        const segments = [...new Set(allFacts.map(row => row.segment))].sort((a,b) => a.localeCompare(b,'fr'));
+        for (const segment of segments) $('segment-filter').add(new Option(segment, segment));
+        $('product-count').textContent = `${base.products_finance} références financières · ${base.products_web} références au catalogue Web`;
+      }
+      function setRange(target, value) {
+        if (target === 'from-month' && value > $('to-month').value) $('to-month').value = value;
+        if (target === 'to-month' && value < $('from-month').value) $('from-month').value = value;
+      }
+      function filterDescription(rows) {
+        if (!rows.length) return 'Aucune donnée pour cette sélection';
+        const from = $('from-month').value, to = $('to-month').value;
+        const monthsCount = new Set(rows.map(row => row.month)).size;
+        return `${monthName(from)} → ${monthName(to)} · ${monthsCount} mois · ${$('segment-filter').value || 'tous segments'}`;
+      }
+      function monthly(rows) {
+        const result = [];
+        for (const month of months.filter(item => item >= $('from-month').value && item <= $('to-month').value)) {
+          const subset = rows.filter(row => row.month === month);
+          if (!subset.length) continue;
+          result.push({
+            month, label: monthName(month), revenue: sum(subset,'revenue'), profit: sum(subset,'gross_profit'),
+            regular: sum(subset,'sales_units'), promo: sum(subset,'promo_units'),
+            promoRevenue: sum(subset,'promo_revenue'), promoProfit: sum(subset,'promo_gross_profit'),
+            price: avg(subset.map(row => Number(row.price) || 0)),
+            cost: avg(subset.map(row => Number(row.purchase_price) || 0)),
+            stock: sum(subset.filter(row => row.has_sales_record), 'stock_eom'),
+            cover: sum(subset.filter(row => row.has_sales_record), 'stock_eom') / (sum(subset,'total_units') || 1),
+            zeroStock: subset.filter(row => row.has_sales_record && row.total_units > 0 && Number(row.stock_eom) === 0).length,
+          });
+        }
+        return result;
+      }
+      function products(rows) {
+        const map = group(rows, row => row.sku);
+        return [...map.values()].map(items => {
+          const first = items[0];
+          const revenue = sum(items,'revenue');
+          const profit = sum(items,'gross_profit');
+          return {sku:first.sku,title:first.title,segment:first.segment,units:sum(items,'total_units'),revenue,profit,
+            margin:revenue ? profit/revenue : 0,promoUnits:sum(items,'promo_units'),
+            zeroStock:items.filter(row=>row.total_units>0&&Number(row.stock_eom)===0).length,
+            stock:items.length?Number(items[items.length-1].stock_eom)||0:0};
+        });
+      }
+      function segments(rows) {
+        const map = group(rows, row => row.segment);
+        return [...map.entries()].map(([segment, items]) => ({segment,revenue:sum(items,'revenue'),profit:sum(items,'gross_profit'),units:sum(items,'total_units'),products:new Set(items.map(row=>row.sku)).size})).sort((a,b)=>b.revenue-a.revenue);
+      }
+      function makeSvg(width,height) {
+        const ns='http://www.w3.org/2000/svg';
+        const svg=document.createElementNS(ns,'svg');
+        svg.setAttribute('viewBox',`0 0 ${width} ${height}`);
+        svg.setAttribute('role','img');
+        return {svg,ns};
+      }
+      function textNode(ns,x,y,value,attrs={}) {
+        const node=document.createElementNS(ns,'text'); node.setAttribute('x',x); node.setAttribute('y',y); node.textContent=value;
+        for(const [key,val] of Object.entries(attrs)) node.setAttribute(key,val);
+        return node;
+      }
+      function renderLine(target, rows, series, options={}) {
+        const el=$(target); el.replaceChildren();
+        if(!rows.length){el.innerHTML='<div class="chart-empty">Aucune donnée sur la période choisie.</div>';return;}
+        const W=720,H=250,L=54,R=15,T=12,B=38,innerW=W-L-R,innerH=H-T-B;
+        const {svg,ns}=makeSvg(W,H);
+        const maxValue=Math.max(1,...rows.flatMap(row=>series.map(item=>Number(row[item.key])||0)))*1.12;
+        for(let i=0;i<5;i++){
+          const y=T+innerH*i/4, value=maxValue*(1-i/4);
+          const line=document.createElementNS(ns,'line'); line.setAttribute('x1',L);line.setAttribute('x2',W-R);line.setAttribute('y1',y);line.setAttribute('y2',y);line.setAttribute('stroke','#eee7df');svg.appendChild(line);
+          svg.appendChild(textNode(ns,L-8,y+4, options.money?euro.format(value):integer.format(value),{'text-anchor':'end','font-size':'10','fill':'#8b7e75'}));
+        }
+        rows.forEach((row,index)=>{
+          const x=L+(rows.length===1?innerW/2:index*innerW/(rows.length-1));
+          const label=document.createElementNS(ns,'text');label.setAttribute('x',x);label.setAttribute('y',H-10);label.setAttribute('text-anchor','middle');label.setAttribute('font-size','10');label.setAttribute('fill','#8b7e75');label.textContent=row.label;svg.appendChild(label);
+        });
+        series.forEach(item=>{
+          const points=rows.map((row,index)=>{
+            const x=L+(rows.length===1?innerW/2:index*innerW/(rows.length-1));
+            const y=T+innerH-(Number(row[item.key])||0)/maxValue*innerH;
+            return [x,y];
+          });
+          const path=document.createElementNS(ns,'path');path.setAttribute('d',points.map((point,index)=>(index?'L':'M')+point[0]+','+point[1]).join(' '));path.setAttribute('fill','none');path.setAttribute('stroke',item.color);path.setAttribute('stroke-width','3');path.setAttribute('stroke-linecap','round');path.setAttribute('stroke-linejoin','round');svg.appendChild(path);
+          points.forEach(([x,y],index)=>{
+            const circle=document.createElementNS(ns,'circle');circle.setAttribute('cx',x);circle.setAttribute('cy',y);circle.setAttribute('r','3.5');circle.setAttribute('fill',item.color);
+            const title=document.createElementNS(ns,'title');title.textContent=`${rows[index].label} · ${item.label} : ${options.money?euro2.format(rows[index][item.key]):integer.format(rows[index][item.key])}`;circle.appendChild(title);svg.appendChild(circle);
+          });
+        });
+        el.appendChild(svg);
+      }
+      function renderBars(target, rows, labelKey, valueKey, options={}) {
+        const el=$(target);el.replaceChildren();
+        if(!rows.length){el.innerHTML='<div class="chart-empty">Aucune donnée sur la période choisie.</div>';return;}
+        const shown=rows.slice(0,options.limit||8), W=720,rowH=31,L=options.left||172,R=88,T=10,H=Math.max(210,T+shown.length*rowH+15),max=Math.max(1,...shown.map(row=>Number(row[valueKey])||0));
+        const {svg,ns}=makeSvg(W,H);
+        shown.forEach((row,index)=>{
+          const y=T+index*rowH+3, value=Number(row[valueKey])||0, barW=Math.max(2,(W-L-R)*value/max);
+          svg.appendChild(textNode(ns,L-10,y+15,String(row[labelKey]).length>23?String(row[labelKey]).slice(0,21)+'…':String(row[labelKey]),{'text-anchor':'end','font-size':'11','fill':'#665b55'}));
+          const bar=document.createElementNS(ns,'rect');bar.setAttribute('x',L);bar.setAttribute('y',y);bar.setAttribute('width',barW);bar.setAttribute('height','19');bar.setAttribute('rx','5');bar.setAttribute('fill',options.color||'#8f1837');svg.appendChild(bar);
+          svg.appendChild(textNode(ns,Math.min(L+barW+8,W-5),y+14,options.money?euro.format(value):integer.format(value),{'font-size':'10','fill':'#655a54'}));
+        });
+        el.appendChild(svg);
+      }
+      function tableMarkup(headers, rows, empty) {
+        if(!rows.length) return `<div class="empty-state">${empty||'Aucune donnée à afficher.'}</div>`;
+        return `<table><thead><tr>${headers.map(item=>`<th class="${item.num?'num':''}">${esc(item.label)}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${headers.map(item=>`<td class="${item.num?'num':''} ${item.name?'product-name':''}">${item.render?item.render(row):esc(row[item.key])}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+      }
+      function renderOverview(rows) {
+        const revenue=sum(rows,'revenue'), profit=sum(rows,'gross_profit'), units=sum(rows,'total_units'), promoUnits=sum(rows,'promo_units');
+        $('kpi-revenue').textContent=euro.format(revenue);
+        $('kpi-profit').textContent=euro.format(profit);
+        $('kpi-margin').textContent=pct.format(revenue?profit/revenue:0);
+        $('kpi-units').textContent=integer.format(units);
+        $('kpi-promo-share').textContent=`dont ${pct.format(units?promoUnits/units:0)} en promotion`;
+        $('selection-overview').textContent=filterDescription(rows);
+        const m=monthly(rows);
+        renderLine('overview-trend',m,[{key:'revenue',label:'CA',color:'#8f1837'},{key:'profit',label:'Marge brute',color:'#d7a85a'}],{money:true});
+        const sg=segments(rows);
+        renderBars('overview-segments',sg,'segment','revenue',{money:true,limit:6});
+        const wine=sg.find(item=>item.segment==='Vin');
+        const nonAlcohol=sg.find(item=>item.segment==='Sans Alcool');
+        const promoRevenue=sum(rows,'promo_revenue');
+        const promoProfit=sum(rows,'promo_gross_profit');
+        const promoUnitsCurrent=sum(rows,'promo_units');
+        const discount=sum(rows,'discount_value');
+        $('overview-alerts').innerHTML=`
+          <article class="callout"><div class="callout-label">Segment moteur</div><strong>${wine?pct.format(revenue?wine.revenue/revenue:0):'—'} du CA sur le vin</strong><p>Le segment Vin est le premier relais de chiffre d’affaires sur la sélection courante.</p></article>
+          <article class="callout"><div class="callout-label">Nouveau marché</div><strong>${nonAlcohol?euro.format(nonAlcohol.revenue):'—'} pour le sans alcool</strong><p>Suivre la gamme à part : elle combine une marge intéressante et une contribution encore limitée au CA.</p></article>
+          <article class="callout"><div class="callout-label">Remises</div><strong>${euro.format(discount)} de remise théorique</strong><p>${integer.format(promoUnitsCurrent)} unités remisées · marge brute constatée ${euro.format(promoProfit)}.</p></article>`;
+      }
+      function renderProducts(rows) {
+        $('selection-products').textContent=filterDescription(rows);
+        const sg=segments(rows);renderBars('product-segments',sg,'segment','revenue',{money:true,limit:7});
+        const na=monthly(rows.filter(row=>row.segment==='Sans Alcool'));
+        renderLine('non-alcohol-trend',na,[{key:'revenue',label:'CA',color:'#2e7158'}],{money:true});
+        const naRev=sum(rows.filter(row=>row.segment==='Sans Alcool'),'revenue');
+        const naProfit=sum(rows.filter(row=>row.segment==='Sans Alcool'),'gross_profit');
+        $('non-alcohol-note').textContent=`Dans cette sélection : ${euro.format(naRev)} de CA et ${pct.format(naRev?naProfit/naRev:0)} de marge brute. La progression mensuelle montre une opportunité à tester, pas encore un marché stabilisé.`;
+        const tableRows=products(rows).sort((a,b)=>b.revenue-a.revenue);
+        $('product-total').textContent=`${tableRows.length} références`;
+        const drawTable=(query='')=>{
+          const sortMode=$('product-sort').value;
+          let filteredProducts=tableRows.filter(row=>String(row.sku).includes(query)||row.title.toLowerCase().includes(query.toLowerCase()));
+          if(sortMode==='revenue-asc') filteredProducts=filteredProducts.filter(row=>row.units>0).sort((a,b)=>a.revenue-b.revenue);
+          else if(sortMode==='profit-desc') filteredProducts.sort((a,b)=>b.profit-a.profit);
+          else filteredProducts.sort((a,b)=>b.revenue-a.revenue);
+          $('product-table').innerHTML=tableMarkup([
+            {label:'SKU',key:'sku'},
+            {label:'Référence',key:'title',name:true,render:r=>`<span class="product-name">${esc(r.title)}</span>`},
+            {label:'Segment',key:'segment',render:r=>`<span class="tag">${esc(r.segment)}</span>`},
+            {label:'Unités',key:'units',num:true,render:r=>integer.format(r.units)},
+            {label:'CA',key:'revenue',num:true,render:r=>euro.format(r.revenue)},
+            {label:'Marge brute',key:'profit',num:true,render:r=>euro.format(r.profit)},
+            {label:'Taux',key:'margin',num:true,render:r=>r.revenue?pct.format(r.margin):'—'}
+          ],filteredProducts.slice(0,80),'Aucune référence ne correspond à la recherche.');
+        };
+        drawTable($('product-search').value||'');
+        $('product-search').oninput=event=>drawTable(event.target.value.trim());
+        $('product-sort').onchange=()=>drawTable($('product-search').value.trim());
+      }
+      function renderPricing(rows) {
+        $('selection-pricing').textContent=filterDescription(rows);
+        const m=monthly(rows);
+        const stockCases=rows.filter(row=>row.has_sales_record&&row.total_units>0&&Number(row.stock_eom)===0);
+        const lowCover=rows.filter(row=>row.has_sales_record&&row.total_units>0&&row.stock_cover_months!==null&&row.stock_cover_months<1);
+        const last=m[m.length-1];
+        const first=m[0];
+        $('kpi-cost-latest').textContent=last?euro2.format(last.cost):'—';
+        $('kpi-cost-change').textContent=first&&last&&first.cost?`${pct.format(last.cost/first.cost-1)} depuis ${monthName(first.month)}`:'Évolution indisponible';
+        $('kpi-stock').textContent=last?integer.format(last.stock):'—';
+        $('kpi-stock-zero').textContent=integer.format(stockCases.length);
+        $('kpi-stock-cover').textContent=integer.format(lowCover.length);
+        renderLine('price-trend',m,[{key:'price',label:'Prix de vente',color:'#8f1837'},{key:'cost',label:'Prix d’achat',color:'#d7a85a'}],{money:true});
+        renderLine('stock-trend',m,[{key:'stock',label:'Stock fin de mois',color:'#8f1837'},{key:'units',label:'Unités vendues',color:'#d7a85a'}],{money:false});
+        const risk=products(rows).filter(row=>row.zeroStock>0).sort((a,b)=>b.zeroStock-a.zeroStock||b.revenue-a.revenue).slice(0,30);
+        $('stock-risk-table').innerHTML=tableMarkup([
+          {label:'SKU',key:'sku'},
+          {label:'Référence',key:'title',name:true,render:r=>`<span class="product-name">${esc(r.title)}</span>`},
+          {label:'Segment',key:'segment',render:r=>`<span class="tag">${esc(r.segment)}</span>`},
+          {label:'Mois concernés',key:'zeroStock',num:true,render:r=>integer.format(r.zeroStock)},
+          {label:'Unités vendues',key:'units',num:true,render:r=>integer.format(r.units)},
+          {label:'CA',key:'revenue',num:true,render:r=>euro.format(r.revenue)}
+        ],risk,'Aucun cas de stock final nul sur la période sélectionnée.');
+      }
+      function renderPromotions(rows) {
+        $('selection-promotions').textContent=filterDescription(rows);
+        const units=sum(rows,'total_units'), promoUnits=sum(rows,'promo_units'), revenue=sum(rows,'revenue'), promoRevenue=sum(rows,'promo_revenue'), promoProfit=sum(rows,'promo_gross_profit'), discount=sum(rows,'discount_value');
+        const listRevenue=rows.reduce((value,row)=>value+(Number(row.promo_units)||0)*(Number(row.price)||0),0);
+        $('kpi-promo-units-share').textContent=pct.format(units?promoUnits/units:0);
+        $('kpi-promo-units').textContent=`${integer.format(promoUnits)} unités en promotion`;
+        $('kpi-promo-revenue').textContent=euro.format(promoRevenue);
+        $('kpi-promo-revenue-share').textContent=`${pct.format(revenue?promoRevenue/revenue:0)} du CA filtré`;
+        $('kpi-promo-margin').textContent=pct.format(promoRevenue?promoProfit/promoRevenue:0);
+        $('kpi-promo-gp').textContent=`${euro.format(promoProfit)} de marge brute`;
+        $('kpi-discount').textContent=pct.format(listRevenue?discount/listRevenue:0);
+        $('kpi-discount-value').textContent=`écart estimé ${euro.format(discount)} vs prix courant`;
+        const m=monthly(rows);
+        renderLine('promo-trend',m,[{key:'promo',label:'Unités en promotion',color:'#8f1837'}],{money:false});
+        const regularUnits=sum(rows,'sales_units'), regularProfit=sum(rows,'regular_gross_profit');
+        const comp=[
+          {label:'Hors promotion',value:regularUnits?regularProfit/regularUnits:0},
+          {label:'En promotion',value:promoUnits?promoProfit/promoUnits:0}
+        ];
+        renderBars('promo-unit-profit',comp,'label','value',{money:true,limit:2,left:150,color:'#bd644c'});
+        const promoByMonth=group(rows.filter(row=>row.promo_units>0),row=>row.month);
+        const campaignRows=[...promoByMonth.entries()].map(([month,items])=>{
+          const promoRev=sum(items,'promo_revenue'), promoGp=sum(items,'promo_gross_profit'), listRev=items.reduce((v,row)=>v+row.promo_units*row.price,0), disc=sum(items,'discount_value');
+          return {month:monthName(month),events:items.length,products:new Set(items.map(row=>row.sku)).size,units:sum(items,'promo_units'),revenue:promoRev,gp:promoGp,discount:listRev?disc/listRev:0};
+        });
+        $('promo-table').innerHTML=tableMarkup([
+          {label:'Mois',key:'month'},
+          {label:'Lignes promotion',key:'events',num:true,render:r=>integer.format(r.events)},
+          {label:'SKU distincts',key:'products',num:true,render:r=>integer.format(r.products)},
+          {label:'Unités',key:'units',num:true,render:r=>integer.format(r.units)},
+          {label:'CA promo',key:'revenue',num:true,render:r=>euro.format(r.revenue)},
+          {label:'Marge brute',key:'gp',num:true,render:r=>euro.format(r.gp)},
+          {label:'Remise pondérée',key:'discount',num:true,render:r=>pct.format(r.discount)}
+        ],campaignRows,'Aucune promotion pour cette sélection.');
+      }
+      function renderRecommendations() {
+        const wine=base.segments.find(row=>row.segment==='Vin');
+        const alcohol=base.segments.find(row=>row.segment==='Sans Alcool');
+        const promo=base;
+        const inv=base.inventory;
+        const items=[
+          {
+            title:'Protéger le socle vin, référence par référence.',
+            body:`Le vin représente ${pct.format(wine.revenue_share)} du CA et ${pct.format(wine.profit_share)} de la marge brute. Cette concentration rend les ruptures et les hausses d’achat particulièrement importantes sur les références contributrices.`,
+            action:'Mettre en place une revue mensuelle des 20 premières références par marge et par CA. Alerter lorsque le stock de fin de mois couvre moins d’un mois de ventes.',
+            metric:`${euro.format(wine.revenue)} de CA · ${euro.format(wine.gross_profit)} de marge brute`
+          },
+          {
+            title:'Faire grandir la gamme sans alcool par étapes.',
+            body:`Les ${alcohol.products} références ont généré ${euro.format(alcohol.revenue)} de CA et une marge brute de ${pct.format(alcohol.margin_rate)}. La part du segment reste de ${pct.format(alcohol.revenue_share)} du CA, avec des ventes observées à partir de mai 2023.`,
+            action:'Mettre en avant les meilleures références, tester un assortiment court par segment de clients, puis comparer ventes, marge et réachat avant d’élargir le stock.',
+            metric:`${integer.format(alcohol.units)} unités · ${euro.format(alcohol.gross_profit)} de marge brute`
+          },
+          {
+            title:'Conditionner les remises à une preuve d’incrément.',
+            body:`Les promotions pèsent ${pct.format(promo.promo_share_units)} des unités et ${pct.format(promo.promo_share_revenue)} du CA. La marge brute est de ${pct.format(promo.promo_margin_rate)} sur les ventes remisées, contre ${pct.format(promo.regular_margin_rate)} hors promotion.`,
+            action:'Tester les remises avec un groupe témoin ou des SKU comparables. Fixer un seuil de volume incrémental avant lancement; suivre la marge après remise et le coût de campagne.',
+            metric:`${euro.format(promo.promo_discount_value)} d’écart de prix observé · ROI non calculable avec ces champs`
+          },
+          {
+            title:'Relier les variations de prix d’achat au réassort.',
+            body:`Le prix d’achat moyen simple progresse de ${pct.format(promo.purchase_cost_changes.period_mean_change_pct)} entre octobre et septembre. En février, l’évolution moyenne est de ${pct.format(promo.purchase_cost_changes.feb_mean_change_pct)}; ${promo.purchase_cost_changes.increased} SKU augmentent, ${promo.purchase_cost_changes.decreased} baissent et ${promo.purchase_cost_changes.unchanged} restent stables.`,
+            action:'Créer une alerte sur l’évolution du coût par SKU et examiner les 10 plus fortes hausses avant les prochaines négociations fournisseurs.',
+            metric:`${inv.stock_zero_after_sales_rows} cas de stock nul en fin de mois après ventes · ${inv.products_with_stock_zero_after_sales} SKU concernés`
+          }
+        ];
+        $('recommendation-list').innerHTML=items.map((item,index)=>`<article class="recommendation"><div class="rec-number">0${index+1}</div><div><h3>${esc(item.title)}</h3><p>${esc(item.body)}</p></div><div class="rec-action"><b>Décision et suivi</b><span>${esc(item.action)}<br><br><strong>${esc(item.metric)}</strong></span></div></article>`).join('');
+      }
+      function renderAll() {
+        const rows=filtered();
+        for(const id of ['overview','products','pricing','promotions']) $(`selection-${id}`).textContent=filterDescription(rows);
+        renderOverview(rows);renderProducts(rows);renderPricing(rows);renderPromotions(rows);renderRecommendations();
+      }
+      document.querySelectorAll('.tab').forEach(button=>button.addEventListener('click',()=>{
+        document.querySelectorAll('.tab').forEach(item=>item.setAttribute('aria-selected',String(item===button)));
+        document.querySelectorAll('.page').forEach(page=>page.classList.toggle('active',page.id===`page-${button.dataset.page}`));
+      }));
+      ['from-month','to-month','segment-filter'].forEach(id=>$(id).addEventListener('change',event=>{setRange(id,event.target.value);renderAll();}));
+      populateFilters();renderAll();
+    })();
+  </script>
+</body>
+</html>

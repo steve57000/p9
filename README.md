@@ -6,7 +6,7 @@ Projet OpenClassrooms P9 : préparer les données BottleNeck, documenter la mét
 
 - `deliverables/Bell_Steve_1_rapport_122026.pdf` — rapport documenté sur les modes d’accès, les données, les KPI et les recommandations.
 - `deliverables/Bell_Steve_1_rapport_122026.docx` — version modifiable du rapport.
-- `dashboard/index.html` — tableau de bord interactif prêt à ouvrir dans un navigateur.
+- `dashboard/index.html` — tableau de bord interactif; ses données sont générées par le script de préparation.
 - `powerbi/Mesures_DAX.dax` et `powerbi/Requete_FactPerformance.m` — mesures et requête de préparation pour la réalisation du rapport dans Power BI Desktop.
 - `data/processed/` — tables nettoyées et agrégats utilisés par les visuels.
 
@@ -32,7 +32,7 @@ Depuis la racine du dépôt :
 python -m http.server 8000
 ```
 
-Ouvrir ensuite `http://localhost:8000/dashboard/` dans un navigateur. Les filtres de période et de segment pilotent les pages « Vue générale », « Marchés & produits », « Prix & stocks » et « Promotions ».
+Après avoir exécuté `python scripts/prepare_data.py`, ouvrir `http://localhost:8000/dashboard/` dans un navigateur. Les filtres de période et de segment pilotent les pages « Vue générale », « Marchés & produits », « Prix & stocks » et « Promotions ».
 
 ## Préparer la version Power BI
 

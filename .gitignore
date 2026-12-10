@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+dashboard/data.js
+.venv/
+venv/
+.DS_Store
+Thumbs.db

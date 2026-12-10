@@ -1,0 +1,73 @@
+// Ajouter ces mesures sur une table de mesures dédiée ou sur FactPerformance.
+
+CA enregistré =
+    SUM ( FactPerformance[Regular_Revenue] )
+        + SUM ( FactPerformance[Promo_Revenue] )
+
+Marge brute calculée =
+    SUM ( FactPerformance[Regular_Gross_Profit] )
+        + SUM ( FactPerformance[Promo_Gross_Profit] )
+
+Taux de marge brute =
+    DIVIDE ( [Marge brute calculée], [CA enregistré] )
+
+Unités vendues =
+    SUM ( FactPerformance[Total_Units] )
+
+Unités hors promotion =
+    SUM ( FactPerformance[Sales_Units] )
+
+Unités en promotion =
+    SUM ( FactPerformance[Promo_Units] )
+
+Part des unités en promotion =
+    DIVIDE ( [Unités en promotion], [Unités vendues] )
+
+CA promotionnel =
+    SUM ( FactPerformance[Promo_Revenue] )
+
+Marge promotionnelle =
+    SUM ( FactPerformance[Promo_Gross_Profit] )
+
+Taux de marge promotionnel =
+    DIVIDE ( [Marge promotionnelle], [CA promotionnel] )
+
+Remise observée =
+    SUM ( FactPerformance[Discount_Value] )
+
+Prix d’achat moyen =
+    AVERAGE ( FactPerformance[Purchase_Price] )
+
+Variation mensuelle du prix d’achat =
+    VAR PrixMoisPrecedent =
+        CALCULATE (
+            [Prix d’achat moyen],
+            DATEADD ( DimDate[Date], -1, MONTH )
+        )
+    RETURN
+        DIVIDE ( [Prix d’achat moyen] - PrixMoisPrecedent, PrixMoisPrecedent )
+
+Stock fin de période =
+    VAR DernierJour = MAX ( DimDate[Date] )
+    RETURN
+        CALCULATE (
+            SUM ( FactPerformance[Stock_EOM] ),
+            DimDate[Date] = DernierJour
+        )
+
+Couverture indicative (mois) =
+    DIVIDE ( [Stock fin de période], [Unités vendues] )
+
+SKU avec ventes et stock nul =
+    CALCULATE (
+        DISTINCTCOUNT ( FactPerformance[SKU] ),
+        FactPerformance[Has_Sales_Record] = 1,
+        FactPerformance[Total_Units] > 0,
+        FactPerformance[Stock_EOM] = 0
+    )
+
+Lignes Sales absentes =
+    CALCULATE (
+        COUNTROWS ( FactPerformance ),
+        FactPerformance[Has_Sales_Record] = 0
+    )
