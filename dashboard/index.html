@@ -60,7 +60,7 @@
     .kpi-label { position: relative; z-index: 1; color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
     .kpi-value { position: relative; z-index: 1; font: 700 26px/1.2 Georgia, serif; margin-top: 10px; white-space: nowrap; }
     .kpi-foot { color: var(--muted); font-size: 11px; margin-top: 3px; }
-    .grid-2 { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(300px, .9fr); gap: 14px; margin-bottom: 14px; }
+    .grid-2 { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(340px, 1fr); gap: 14px; margin-bottom: 14px; }
     .grid-equal { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 14px; }
     .panel { padding: 18px; min-width: 0; }
     .panel-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 13px; }
@@ -170,7 +170,7 @@
         </div>
         <div class="grid-2">
           <article class="panel"><div class="panel-head"><div><h3>CA et marge par mois</h3><div class="panel-sub">Les pics et replis deviennent visibles au fil de l’année.</div></div><span class="pill">€</span></div><div class="chart" id="overview-trend"></div><div class="legend"><span><i class="dot" style="background:#8f1837"></i>CA</span><span><i class="dot" style="background:#d7a85a"></i>Marge brute</span></div></article>
-          <article class="panel"><div class="panel-head"><div><h3>Contribution des segments</h3><div class="panel-sub">CA enregistré selon le filtre sélectionné.</div></div></div><div class="chart" id="overview-segments"></div></article>
+          <article class="panel"><div class="panel-head"><div><h3>Contribution des segments</h3><div class="panel-sub">Montant et part du CA enregistré dans la sélection.</div></div></div><div class="chart" id="overview-segments"></div></article>
         </div>
         <div class="alert-grid" id="overview-alerts"></div>
         <div class="note">Le CA correspond aux prix enregistrés dans la base. La TVA n’est pas retraitée. La marge brute ne comprend ni frais logistiques, ni coûts marketing, ni autres charges.</div>
@@ -389,6 +389,32 @@
         });
         el.appendChild(svg);
       }
+      function renderSegmentContribution(rows) {
+        const el=$('overview-segments');
+        if(!rows.length){el.innerHTML='<div class="chart-empty">Aucune donnée sur la période choisie.</div>';return;}
+        const width=Math.round(el.clientWidth||el.getBoundingClientRect().width);
+        if(!width) return;
+        const shown=rows.slice(0,6), W=width, labelWidth=Math.min(172,Math.max(122,Math.round(W*.36)));
+        const valueWidth=Math.min(130,Math.max(98,Math.round(W*.27))), L=labelWidth, R=valueWidth;
+        const top=10,rowH=40,H=top+shown.length*rowH+10,plotW=Math.max(24,W-L-R),total=sum(rows,'revenue');
+        const max=Math.max(1,...shown.map(row=>Number(row.revenue)||0));
+        const {svg,ns}=makeSvg(W,H);
+        svg.setAttribute('aria-label','Chiffre d’affaires et part du total par segment');
+        shown.forEach((row,index)=>{
+          const y=top+index*rowH, value=Number(row.revenue)||0, share=total?value/total:0;
+          const label=String(row.segment);
+          svg.appendChild(textNode(ns,L-10,y+22,label,{'text-anchor':'end','font-size':W<350?'11':'12','fill':'#4d423c'}));
+          const track=document.createElementNS(ns,'rect');
+          track.setAttribute('x',L);track.setAttribute('y',y+7);track.setAttribute('width',plotW);track.setAttribute('height','18');track.setAttribute('rx','6');track.setAttribute('fill','#efe7df');svg.appendChild(track);
+          const bar=document.createElementNS(ns,'rect');
+          bar.setAttribute('x',L);bar.setAttribute('y',y+7);bar.setAttribute('width',Math.max(2,plotW*value/max));bar.setAttribute('height','18');bar.setAttribute('rx','6');bar.setAttribute('fill','#8f1837');
+          const title=document.createElementNS(ns,'title');title.textContent=`${label} · ${euro2.format(value)} · ${pct.format(share)} du CA`;bar.appendChild(title);svg.appendChild(bar);
+          const valueX=L+plotW+8;
+          svg.appendChild(textNode(ns,valueX,y+17,euro.format(value),{'font-size':W<350?'11':'12','font-weight':'700','fill':'#3e3430'}));
+          svg.appendChild(textNode(ns,valueX,y+32,`${pct.format(share)} du CA`,{'font-size':'10','fill':'#716762'}));
+        });
+        el.replaceChildren(svg);
+      }
       function tableMarkup(headers, rows, empty) {
         if(!rows.length) return `<div class="empty-state">${empty||'Aucune donnée à afficher.'}</div>`;
         return `<table><thead><tr>${headers.map(item=>`<th class="${item.num?'num':''}">${esc(item.label)}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${headers.map(item=>`<td class="${item.num?'num':''} ${item.name?'product-name':''}">${item.render?item.render(row):esc(row[item.key])}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
@@ -404,7 +430,7 @@
         const m=monthly(rows);
         renderLine('overview-trend',m,[{key:'revenue',label:'CA',color:'#8f1837'},{key:'profit',label:'Marge brute',color:'#d7a85a'}],{money:true});
         const sg=segments(rows);
-        renderBars('overview-segments',sg,'segment','revenue',{money:true,limit:6});
+        renderSegmentContribution(sg);
         const wine=sg.find(item=>item.segment==='Vin');
         const nonAlcohol=sg.find(item=>item.segment==='Sans Alcool');
         const promoRevenue=sum(rows,'promo_revenue');
@@ -546,8 +572,16 @@
       document.querySelectorAll('.tab').forEach(button=>button.addEventListener('click',()=>{
         document.querySelectorAll('.tab').forEach(item=>item.setAttribute('aria-selected',String(item===button)));
         document.querySelectorAll('.page').forEach(page=>page.classList.toggle('active',page.id===`page-${button.dataset.page}`));
+        if(button.dataset.page==='overview') renderSegmentContribution(segments(filtered()));
       }));
       ['from-month','to-month','segment-filter'].forEach(id=>$(id).addEventListener('change',event=>{setRange(id,event.target.value);renderAll();}));
+      let segmentResizeTimer;
+      window.addEventListener('resize',()=>{
+        clearTimeout(segmentResizeTimer);
+        segmentResizeTimer=setTimeout(()=>{
+          if($('page-overview').classList.contains('active')) renderSegmentContribution(segments(filtered()));
+        },120);
+      });
       populateFilters();renderAll();
     })();
   </script>
