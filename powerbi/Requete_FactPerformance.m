@@ -9,14 +9,14 @@ let
             CAST(f.SKU AS INTEGER) AS SKU,
             f.Taxe_Statut AS Tax_Status,
             f.Onsale_Web AS OnSale_Web,
-            f.Price AS Price_Raw,
-            f.Purchase_Price AS Purchase_Price_Raw,
+            CAST(NULLIF(REPLACE(TRIM(CAST(f.Price AS TEXT)), ',', '.'), '') AS REAL) AS Price_Raw,
+            CAST(NULLIF(REPLACE(TRIM(CAST(f.Purchase_Price AS TEXT)), ',', '.'), '') AS REAL) AS Purchase_Price_Raw,
             CASE WHEN s.Key_Sales IS NULL THEN 0 ELSE 1 END AS Has_Sales_Record,
             CASE WHEN s.Key_Sales IS NULL THEN 0 ELSE COALESCE(CAST(NULLIF(s.Sales, '') AS INTEGER), 0) END AS Sales_Units,
             CAST(NULLIF(s.Orders, '') AS INTEGER) AS Orders_Units,
             CAST(NULLIF(s.Stock, '') AS INTEGER) AS Stock_EOM,
             COALESCE(CAST(NULLIF(p.Sales_Offer, '') AS INTEGER), 0) AS Promo_Units,
-            p.Price_Offer AS Promo_Price_Raw,
+            CAST(NULLIF(REPLACE(TRIM(CAST(p.Price_Offer AS TEXT)), ',', '.'), '') AS REAL) AS Promo_Price_Raw,
             p.Start_Date AS Promo_Start,
             p.End_Date AS Promo_End,
             w.Segment AS Segment,
@@ -32,12 +32,18 @@ let
     ",
     Source = Odbc.Query("dsn=Bottleneck", Sql),
     NumberFR = (value as any) as nullable number =>
-        if value = null or Text.Trim(Text.From(value)) = "" then null
-        else Number.FromText(Text.Replace(Text.Trim(Text.From(value)), ",", "."), "en-US"),
+        if value = null then null
+        else if Value.Is(value, type number) then Number.From(value)
+        else
+            let
+                TextValue = Text.Trim(Text.From(value, "en-US"))
+            in
+                if TextValue = "" then null
+                else Number.FromText(Text.Replace(TextValue, ",", "."), "en-US"),
     CleanedAmounts = Table.TransformColumns(Source, {
-        {"Price_Raw", each NumberFR(_), type number},
-        {"Purchase_Price_Raw", each NumberFR(_), type number},
-        {"Promo_Price_Raw", each NumberFR(_), type number}
+        {"Price_Raw", each NumberFR(_), type nullable number},
+        {"Purchase_Price_Raw", each NumberFR(_), type nullable number},
+        {"Promo_Price_Raw", each NumberFR(_), type nullable number}
     }),
     RenamedAmounts = Table.RenameColumns(CleanedAmounts, {
         {"Price_Raw", "Price"},

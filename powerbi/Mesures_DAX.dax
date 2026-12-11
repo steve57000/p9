@@ -38,14 +38,19 @@ Remise observée =
 Prix d’achat moyen =
     AVERAGE ( FactPerformance[Purchase_Price] )
 
-Variation mensuelle du prix d’achat =
-    VAR PrixMoisPrecedent =
-        CALCULATE (
-            [Prix d’achat moyen],
-            DATEADD ( DimDate[Date], -1, MONTH )
-        )
-    RETURN
-        DIVIDE ( [Prix d’achat moyen] - PrixMoisPrecedent, PrixMoisPrecedent )
+Variation mensuelle du prix d'achat =
+VAR DateCourante = MAX ( DimDate[date] )
+VAR PrixPrecedent =
+    CALCULATE (
+        [Prix d'achat moyen],
+        REMOVEFILTERS ( DimDate ),
+        DimDate[date] = EDATE ( DateCourante, -1 )
+    )
+RETURN
+    DIVIDE (
+        [Prix d'achat moyen] - PrixPrecedent,
+        PrixPrecedent
+    )
 
 Stock fin de période =
     VAR DernierJour = MAX ( DimDate[Date] )

@@ -1,0 +1,872 @@
+﻿sku,title,segment,product_type,capacity,status,web_catalogued,web_created,rating_count,average_rating
+38,Emile Boeckel Crémant Brut Blanc de Blancs,Vin,Vin,75cl,publish,True,2022-04-18,8,3.4
+41,Marcel Windholtz Eau de Vie de Marc de Gewurztraminer,Vin,Vin,70cl,publish,True,2022-04-14,1,4.4
+304,Champagne Gosset Grande Réserve,Spiritueux,Champagne,75cl,publish,True,2021-02-13,0,
+523,Cognac Normandin Mercier VFC,Spiritueux,Cognac,70cl,publish,True,2020-04-06,3,3.7
+531,Champagne Petit Lebrun & Fils Blanc de Blancs Grand Cru,Spiritueux,Champagne,75cl,publish,True,2021-07-18,5,3.2
+791,Marcel Windholtz Eau de Vie de Baie de Houx,Vin,Vin,70cl,publish,True,2022-04-14,0,
+793,Marcel Windholtz Eau de Vie de Coing,Vin,Vin,70cl,publish,True,2022-04-14,0,
+798,Marcel Windholtz Eau de Vie de Kirsch d'Alsace Réserve Particulière,Vin,Vin,70cl,publish,True,2022-04-14,0,
+802,Marcel Windholtz Eau de Vie de Marc de Muscat,Vin,Vin,70cl,publish,True,2022-04-14,0,
+804,Marcel Windholtz Eau de Vie de Mirabelle d'Alsace Réserve Particulière,Vin,Vin,70cl,publish,True,2022-04-14,2,3.2
+805,Marcel Windholtz Eau de Vie de Poire Williams Réserve Particulière,Vin,Vin,70cl,publish,True,2022-04-14,0,
+807,Marcel Windholtz Eau de Vie de Prunelle Sauvage,Vin,Vin,70cl,publish,True,2022-04-14,2,3.3
+812,Marcel Windholtz Eau de Vie de Sureau,Vin,Vin,70cl,publish,True,2022-04-14,1,3.4
+1360,Champagne Mailly Grand Cru Brut Réserve,Spiritueux,Champagne,75cl,publish,True,2021-02-13,0,
+1364,Champagne Mailly Grand Cru Brut Rosé,Spiritueux,Champagne,75cl,publish,True,2021-02-13,0,
+1366,Champagne Mailly Grand Cru Intemporelle 2010,Spiritueux,Champagne,75cl,publish,True,2021-02-13,2,4.1
+1662,Champagne Gosset Grand Rosé,Spiritueux,Champagne,75cl,publish,True,2021-02-13,0,
+2179,Marcel Windholtz Eau de Vie de Quetsch d'Alsace Réserve Particulière,Vin,Vin,70cl,publish,True,2022-04-14,1,4.7
+2361,Marcel Windholtz Eau de Vie de Framboise d'Alsace,Vin,Vin,70cl,publish,True,2022-04-14,3,4.0
+2534,Marcel Windholtz Eau de Vie de Fraise,Vin,Vin,70cl,publish,True,2022-04-14,0,
+3383,Nouvelle-Zélande Marlborough Kim Crawford Sauvignon Blanc 2020,Vin,Vin,75cl,publish,True,2022-09-01,2,4.2
+3506,Cognac Frapin VSOP,Spiritueux,Cognac,70cl,publish,True,2020-03-22,3,4.0
+3507,Cognac Frapin Château de Fontpinot XO,Spiritueux,Cognac,70cl,publish,True,2020-03-22,2,3.1
+3509,Cognac Frapin Cigar Blend,Spiritueux,Cognac,70cl,publish,True,2020-03-22,0,
+3510,Cognac Frapin VIP XO,Spiritueux,Cognac,70cl,publish,True,2020-03-22,1,3.5
+3568,Emile Boeckel Crémant Brut Rosé,Vin,Vin,75cl,publish,True,2022-04-19,6,4.3
+4055,SKU 4055,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4090,SKU 4090,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4092,SKU 4092,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4195,SKU 4195,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4209,SKU 4209,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4233,SKU 4233,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4278,SKU 4278,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4279,SKU 4279,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4289,SKU 4289,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4565,SKU 4565,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4568,SKU 4568,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4577,SKU 4577,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4578,SKU 4578,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4584,SKU 4584,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4594,SKU 4594,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4599,SKU 4599,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4659,SKU 4659,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4679,Champagne Mailly Grand Cru Les Echansons 2007,Spiritueux,Champagne,75cl,publish,True,2021-03-01,1,3.4
+4692,SKU 4692,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4693,SKU 4693,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4697,SKU 4697,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4698,SKU 4698,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4702,SKU 4702,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4721,SKU 4721,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4738,SKU 4738,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4741,SKU 4741,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4744,SKU 4744,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4798,SKU 4798,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4864,SKU 4864,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4869,SKU 4869,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4874,SKU 4874,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4911,SKU 4911,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4921,SKU 4921,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4922,SKU 4922,Non renseigné,Non renseigné,,Non renseigné,False,,,
+4973,SKU 4973,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5017,SKU 5017,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5018,SKU 5018,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5020,SKU 5020,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5021,SKU 5021,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5070,SKU 5070,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5075,SKU 5075,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5505,SKU 5505,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5559,SKU 5559,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5560,SKU 5560,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5569,SKU 5569,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5570,SKU 5570,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5646,Domaine Muré Crémant d'Alsace Cuvée Prestige,Vin,Vin,75cl,publish,True,2022-04-18,5,4.3
+5800,SKU 5800,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5805,SKU 5805,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5808,SKU 5808,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5952,SKU 5952,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5953,SKU 5953,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5954,SKU 5954,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5955,SKU 5955,Non renseigné,Non renseigné,,Non renseigné,False,,,
+5957,SKU 5957,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6100,SKU 6100,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6125,SKU 6125,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6324,SKU 6324,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6327,SKU 6327,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6594,SKU 6594,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6616,Domaine Huet Vouvray Le Clos du Bourg Moelleux Première Trie 2008,Vin,Vin,75cl,publish,True,2022-02-20,0,
+6821,SKU 6821,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6824,SKU 6824,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6825,SKU 6825,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6826,SKU 6826,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6864,SKU 6864,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6866,SKU 6866,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6869,SKU 6869,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6875,SKU 6875,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6898,SKU 6898,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6899,SKU 6899,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6900,SKU 6900,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6901,SKU 6901,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6902,SKU 6902,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6903,SKU 6903,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6904,SKU 6904,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6905,SKU 6905,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6906,SKU 6906,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6907,SKU 6907,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6908,SKU 6908,Non renseigné,Non renseigné,,Non renseigné,False,,,
+6909,SKU 6909,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7008,SKU 7008,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7009,SKU 7009,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7010,SKU 7010,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7015,SKU 7015,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7032,Planeta Sicilia Passito di Noto 2016,Vin,Vin,50cl,publish,True,2021-07-26,0,
+7033,Huile d'Olive Extra Vierge Planeta Selezione Chef 3L,Huile,Huile d'olive,300cl,publish,True,2023-03-13,0,
+7081,SKU 7081,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7084,SKU 7084,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7085,SKU 7085,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7086,Champagne Mailly Grand Cru Intemporelle Rosé 2009,Spiritueux,Champagne,75cl,publish,True,2021-02-13,3,4.5
+7087,SKU 7087,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7088,SKU 7088,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7131,SKU 7131,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7132,SKU 7132,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7133,SKU 7133,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7136,SKU 7136,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7137,SKU 7137,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7159,SKU 7159,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7161,SKU 7161,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7162,SKU 7162,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7163,SKU 7163,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7164,SKU 7164,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7168,SKU 7168,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7169,SKU 7169,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7170,SKU 7170,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7192,SKU 7192,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7193,SKU 7193,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7194,SKU 7194,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7195,SKU 7195,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7196,SKU 7196,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7200,SKU 7200,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7201,SKU 7201,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7203,SKU 7203,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7204,SKU 7204,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7329,SKU 7329,Non renseigné,Non renseigné,,Non renseigné,False,,,
+7818,Champagne Gosset Grand Blanc de Blancs,Spiritueux,Champagne,75cl,publish,True,2021-03-01,0,
+7819,Cognac Frapin Château de Fontpinot 1989 20 Ans d'Age,Spiritueux,Cognac,70cl,publish,True,2020-03-22,0,
+8193,Emile Boeckel Crémant Chardonnay Extra Brut 2016,Vin,Vin,75cl,publish,True,2022-03-04,3,3.2
+8344,Domaine Muré Crémant d'Alsace Rosé,Vin,Vin,75cl,publish,True,2022-04-18,0,
+8365,Parés Baltà Cava Brut Nature,Vin,Vin,75cl,publish,True,2021-01-29,17,3.4
+8463,Domaine Huet Vouvray Le Mont Moelleux Première Trie 2008,Vin,Vin,75cl,publish,True,2022-11-26,0,
+9562,Champagne Larmandier-Bernier Latitude,Spiritueux,Champagne,75cl,publish,True,2021-03-02,0,
+9636,Wemyss Malts Blended Malt Scotch Whisky The Hive 12 ans,Spiritueux,Whisky,70cl,publish,True,2020-03-22,2,4.0
+9937,Marcel Richaud Cairanne Rouge Les Estrambords 2011,Vin,Vin,75cl,publish,True,2022-05-17,1,3.2
+10014,Darnley's London Dry Gin Original,Spiritueux,Gin,70cl,publish,True,2020-04-04,3,3.8
+10459,Alphonse Mellot Sancerre Rouge Génération XIX 2011,Vin,Vin,75cl,publish,True,2022-04-13,0,
+10775,Albert Mann Pinot Gris Vendanges Tardives Altenbourg 2011,Vin,Vin,75cl,publish,True,2022-04-17,3,4.3
+10814,Thierry Germain Saumur-Champigny Outre Terre 2013,Vin,Vin,75cl,publish,True,2022-04-17,2,4.5
+11049,Alphonse Mellot Sancerre Rouge En Grands Champs 2012,Vin,Vin,75cl,publish,True,2022-04-13,3,4.7
+11225,Champagne Larmandier-Bernier Terre de Vertus Premier Cru 2011,Spiritueux,Champagne,75cl,publish,True,2021-06-06,0,
+11258,Huile d'Olive Extra Vierge Planeta 50cl,Huile,Huile d'olive,50cl,publish,True,2023-03-13,4,3.1
+11277,Château Monbrison Margaux Bouquet de Monbrison 2012,Vin,Vin,75cl,publish,True,2021-03-19,2,4.7
+11467,Wemyss Malts Blended Malt Scotch Whisky Peat Chimney,Spiritueux,Whisky,70cl,publish,True,2020-03-22,1,3.7
+11585,Wemyss Malts Blended Malt Scotch Whisky The Hive,Spiritueux,Whisky,70cl,publish,True,2020-03-12,0,
+11586,Wemyss Malts Blended Malt Scotch Whisky Spice King,Spiritueux,Whisky,70cl,publish,True,2020-03-22,2,4.0
+11587,Wemyss Malts Blended Scotch Whisky Lord Elcho,Spiritueux,Whisky,70cl,publish,True,2020-03-22,2,3.9
+11601,Domaine des Comtes Lafon Volnay 1er Cru Champans 2013,Vin,Vin,75cl,publish,True,2021-07-25,0,
+11602,Domaine des Comtes Lafon Volnay 1er Cru Santenots du Milieu 2013,Vin,Vin,75cl,publish,True,2022-07-17,3,3.4
+11641,Champagne Gosset Grand Millésime 2006,Spiritueux,Champagne,75cl,publish,True,2021-02-13,1,4.7
+11668,Zind-Humbrecht Pinot Gris Grand Cru Rangen De Thann Clos Saint-Urbain 2012,Vin,Vin,75cl,publish,True,2022-02-13,0,
+11669,Zind-Humbrecht Gewurztraminer Clos Windsbuhl 2012,Vin,Vin,75cl,publish,True,2021-04-18,0,
+11736,Domaine de l'Ecu Muscadet Taurus 2012,Vin,Vin,75cl,publish,True,2021-01-31,2,4.2
+11847,Thierry Germain Saumur-Champigny Outre Terre 2014,Vin,Vin,75cl,publish,True,2022-04-17,0,
+11849,Thierry Germain Saumur Blanc Terres 2014,Vin,Vin,75cl,publish,True,2022-04-17,1,4.2
+11862,Gilles Robin Hermitage Rouge 2012,Vin,Vin,75cl,publish,True,2022-02-12,0,
+11933,Maison Trimbach Riesling Cuvée Frédéric Emile 2008,Vin,Vin,75cl,publish,True,2021-03-26,3,4.6
+11996,Champagne Agrapart & Fils Les 7 Crus Brut Blanc de Blancs,Spiritueux,Champagne,75cl,publish,True,2021-07-18,0,
+11997,Champagne Agrapart & Fils Terroirs Brut Blanc de Blancs Grand Cru,Spiritueux,Champagne,75cl,publish,True,2021-07-18,0,
+12045,Château de Vaudieu Châteauneuf-du-Pape Blanc 2020,Vin,Vin,75cl,publish,True,2022-02-12,3,4.8
+12194,La Préceptorie Maury Blanc 2020,Vin,Vin,75cl,publish,True,2022-09-13,2,3.1
+12203,Domaine Huet Vouvray Haut-Lieu Demi-Sec 2015,Vin,Vin,75cl,publish,True,2022-02-20,0,
+12315,Chili Montsecano (Ostertag) Pinot Noir 2013,Vin,Vin,75cl,publish,True,2022-09-06,3,4.3
+12339,Stéphane Tissot Arbois Blanc Les Bruyères 2020,Vin,Vin,75cl,publish,True,2021-03-28,2,3.5
+12365,Parés Baltà Penedès Electio 2013,Vin,Vin,75cl,publish,True,2021-01-29,0,
+12366,Parés Baltà Penedès Hisenda Miret 2013,Vin,Vin,75cl,publish,True,2021-01-29,0,
+12476,Domaine Huet Vouvray Le Mont Moelleux 2015,Vin,Vin,50cl,publish,True,2022-02-20,0,
+12494,Australie Harkham Wines Old Vines 2011,Vin,Vin,75cl,publish,True,2022-09-06,0,
+12496,Chili De Martino Viejas Tinajas Cinsault 2013,Vin,Vin,75cl,publish,True,2022-09-06,2,3.8
+12585,Champagne Egly-Ouriet Premier Cru Les Vignes de Vrigny,Spiritueux,Champagne,75cl,publish,True,2021-03-02,0,
+12586,Champagne Egly-Ouriet Grand Cru Brut Tradition,Spiritueux,Champagne,75cl,publish,True,2021-03-02,1,3.4
+12587,Champagne Egly-Ouriet Grand Cru Brut Rosé,Spiritueux,Champagne,75cl,publish,True,2021-03-02,3,3.5
+12588,Champagne Egly-Ouriet Grand Cru Extra Brut V.P.,Spiritueux,Champagne,75cl,publish,True,2021-03-02,2,3.4
+12589,Champagne Egly-Ouriet Grand Cru Blanc de Noirs,Spiritueux,Champagne,75cl,publish,True,2021-03-02,0,
+12599,Domaine de l'Ecu Muscadet Orthogneiss 2014,Vin,Vin,75cl,publish,True,2022-02-16,17,4.6
+12639,Wemyss Malts Blended Malt Scotch Whisky The Hive Batch Strength,Spiritueux,Whisky,70cl,publish,True,2020-03-22,3,3.4
+12640,Wemyss Malts Blended Malt Scotch Whisky Spice King Batch Strength,Spiritueux,Whisky,70cl,publish,True,2020-03-22,2,3.4
+12641,Wemyss Malts Blended Malt Scotch Whisky Peat Chimney Batch Strength,Spiritueux,Whisky,70cl,publish,True,2020-03-22,0,
+12657,Domaine de Bellivière Jasnières Les Rosiers 2015,Vin,Vin,75cl,publish,True,2022-02-16,0,
+12771,Maurice Schoech Riesling Grand Cru Rangen de Thann 2014,Vin,Vin,75cl,publish,True,2022-04-19,3,3.7
+12790,Domaine des Comtes Lafon Volnay 1er Cru Champans 2014,Vin,Vin,75cl,publish,True,2021-07-25,2,3.9
+12791,Domaine des Comtes Lafon Volnay 1er Cru Santenots du Milieu 2014,Vin,Vin,75cl,publish,True,2022-07-17,3,3.8
+12857,Château de Meursault Puligny-Montrachet 1er Cru Champ Canet 2014,Vin,Vin,75cl,publish,True,2022-04-12,3,4.5
+12869,Stéphane Tissot Arbois D.D. 2022,Vin,Vin,75cl,publish,True,2021-03-28,2,4.9
+12881,Domaine de Montbourgeau L'Etoile Vin Jaune 2009,Vin,Vin,62cl,publish,True,2021-03-28,0,
+12882,Domaine de Montbourgeau Vin de Paille 2013,Vin,Vin,75cl,publish,True,2021-03-28,2,4.4
+12942,Domaine Sérol Vin Mousseux Rosé Turbullent Méthode Ancestrale,Vin,Vin,75cl,publish,True,2022-02-27,2,3.8
+13032,Château de La Liquière Faugères Tucade 2020,Vin,Vin,75cl,publish,True,2022-02-15,3,4.6
+13052,Domaine Des Croix Savigny-Lès-Beaune 1er Cru Les Peuillets 2015,Vin,Vin,75cl,publish,True,2022-05-15,0,
+13072,Plateau des Chênes Lirac 2016,Vin,Vin,75cl,publish,True,2022-02-12,15,3.5
+13073,Château de Vaudieu Châteauneuf-du-Pape Amiral G 2015,Vin,Vin,75cl,publish,True,2021-04-25,0,
+13074,Château de Vaudieu Châteauneuf-du-Pape L'Avenue 2015,Vin,Vin,75cl,publish,True,2022-02-12,0,
+13078,Le Vieux Donjon Châteauneuf-du-Pape 2013,Vin,Vin,75cl,publish,True,2022-02-12,0,
+13089,Domaine Sérol Côte Roannaise Rosé Cabochard 2016,Vin,Vin,75cl,publish,True,2022-02-27,4,3.8
+13096,Maurice Schoech Crémant d'Alsace Brut Rosé Bulles de Granite,Vin,Vin,75cl,publish,True,2022-04-19,8,4.2
+13117,Le Vieux Donjon Châteauneuf-du-Pape 2022,Vin,Vin,75cl,publish,True,2022-02-12,0,
+13127,Clos du Mont-Olivet Châteauneuf-du-Pape 2012,Vin,Vin,75cl,publish,True,2022-02-12,2,4.6
+13172,Rimauresq Côtes de Provence Rouge Cru Classé Quintessence 2020,Vin,Vin,75cl,publish,True,2022-02-28,0,
+13209,Zind-Humbrecht Muscat Grand Cru Goldert 2015,Vin,Vin,75cl,publish,True,2022-02-13,0,
+13211,Zind-Humbrecht Riesling Clos Windsbuhl 2014,Vin,Vin,75cl,publish,True,2021-04-18,2,4.6
+13215,Zind-Humbrecht Pinot Gris Clos Windsbuhl 2013,Vin,Vin,75cl,publish,True,2021-04-18,0,
+13217,Zind-Humbrecht Gewurztraminer Grand Cru Rangen De Thann Clos Saint-Urbain 2013,Vin,Vin,75cl,publish,True,2022-02-13,2,4.6
+13230,Cognac Frapin Château de Fontpinot XO 1/2,Spiritueux,Cognac,70cl,publish,True,2020-03-22,0,
+13291,Château de Chantegrive Graves Blanc Caroline 2022,Vin,Vin,75cl,publish,True,2021-03-19,2,4.9
+13313,Château Dutruch Grand Poujeaux Moulis 2016,Vin,Vin,75cl,publish,True,2022-06-07,2,3.0
+13379,Domaine Rouge Garance Côtes du Rhône Villages Garances 2016,Vin,Vin,75cl,publish,True,2022-05-17,11,4.9
+13412,Jean-Paul Brun Beaujolais L'Ancien 2022,Vin,Vin,75cl,publish,True,2022-04-18,1,4.3
+13416,Emile Boeckel Gewurztraminer Grand Cru Zotzenberg 2022,Vin,Vin,75cl,publish,True,2022-02-13,2,4.4
+13435,Domaine des Bosquets Gigondas La Colline 2020,Vin,Vin,75cl,publish,True,2022-02-12,3,3.3
+13453,Parés Baltà Penedès Mas Petit 2020,Vin,Vin,75cl,publish,True,2022-02-14,6,4.0
+13460,Domaine Sérol Côte Roannaise Perdrizière 2016,Vin,Vin,75cl,publish,True,2022-02-27,17,4.9
+13514,Thierry Germain Saumur-Champigny La Marginale 2022,Vin,Vin,75cl,publish,True,2022-04-17,2,4.3
+13515,Thierry Germain Saumur-Champigny Franc De Pied 2016,Vin,Vin,75cl,publish,True,2022-04-17,1,4.6
+13516,Thierry Germain Saumur-Champigny Les Mémoires 2022,Vin,Vin,75cl,publish,True,2022-04-17,0,
+13517,Thierry Germain Saumur-Champigny Outre Terre 2022,Vin,Vin,75cl,publish,True,2022-04-17,3,3.9
+13520,Thierry Germain Saumur Blanc Clos Roman 2022,Vin,Vin,75cl,publish,True,2022-11-26,3,4.5
+13531,Domaine de Montgilet Anjou Rouge 2022,Vin,Vin,75cl,publish,True,2022-07-27,8,3.1
+13557,Domaine des Terres d'Ocre Saint-Pourçain Rouge Instant T 2020,Vin,Vin,75cl,publish,True,2021-01-31,2,4.4
+13567,Château La Croix Meunier Saint-Emilion Grand Cru 2014,Vin,Vin,75cl,publish,True,2021-03-19,13,3.6
+13572,Château Tour Haut-Caussan Médoc 2020,Vin,Vin,75cl,publish,True,2021-03-19,2,3.6
+13599,Champagne Mailly Grand Cru Blanc de Pinot Noir,Spiritueux,Champagne,75cl,publish,True,2021-03-01,2,5.0
+13604,Château de Meursault Beaune-Grèves Les Trois Journaux 1er Cru 2020,Vin,Vin,75cl,publish,True,2022-04-12,3,4.2
+13627,Domaine de Montgilet Anjou Rouge Les Yvonnais 2015,Vin,Vin,75cl,publish,True,2022-04-18,5,3.5
+13647,Vincent Carême Vouvray Moelleux 2015,Vin,Vin,75cl,publish,True,2022-04-17,3,4.7
+13659,Domaine Plageoles Vin de France Contre-Pied 2016,Vin,Vin,75cl,publish,True,2022-04-17,16,5.0
+13662,Domaine de l'Ancienne Cure Pécharmant L'Abbaye 2015,Vin,Vin,75cl,publish,True,2021-04-18,9,4.1
+13736,Domaine Plageoles Côtes du Tarn Blanc Sec Ondenc,Vin,Vin,75cl,publish,True,2022-04-17,3,4.8
+13754,Maurice Schoech Pinot Gris Vendanges Tardives 2020,Vin,Vin,75cl,publish,True,2022-04-19,0,
+13762,Domaine Rotier Gaillac Blanc Sec Renaissance 2015,Vin,Vin,75cl,publish,True,2022-04-17,4,3.6
+13765,Wemyss Malts Blended Malt Scotch Whisky Vanilla Burst,Spiritueux,Whisky,70cl,publish,True,2020-03-22,2,4.7
+13766,Wemyss Malts Blended Malt Scotch Whisky Treacle Chest,Spiritueux,Whisky,70cl,publish,True,2020-03-22,1,3.3
+13809,Antoine-Marie Arena Vin de France Rouge San Giovanni 2017,Vin,Vin,75cl,publish,True,2022-05-15,2,3.8
+13814,Jean-Batiste Arena Muscat du Cap Corse 2020,Vin,Vin,75cl,publish,True,2022-05-15,0,
+13849,Huiles d'Olive Extra Vierge Planeta 3x 10cl,Huile,Huile d'olive,3x 10cl,publish,True,2023-03-13,5,4.1
+13853,Champagne Larmandier-Bernier Grand Cru Les Chemins d'Avize 2011,Spiritueux,Champagne,75cl,publish,True,2021-03-02,0,
+13854,Champagne Larmandier-Bernier Grand Cru Vieilles Vignes du Levant 2008,Spiritueux,Champagne,75cl,publish,True,2021-03-02,0,
+13895,Château Saransot-Dupré Bordeaux Blanc 2022,Vin,Vin,75cl,publish,True,2021-03-19,2,4.3
+13904,Australie Maverick Breechens Blend 2012,Vin,Vin,75cl,publish,True,2022-09-06,1,4.5
+13905,Maroc Graillot/Thaleb Tandem Syrah 2020,Vin,Vin,75cl,publish,True,2022-02-16,8,4.6
+13910,Gilbert Picq Chablis 1er Cru Vaucoupin 2016,Vin,Vin,75cl,publish,True,2021-03-28,0,
+13913,Champagne Agrapart & Fils Minéral Extra Brut Blanc de Blancs Grand Cru 2012,Spiritueux,Champagne,75cl,publish,True,2021-07-18,0,
+13914,Champagne Agrapart & Fils L'Avizoise Extra Brut Blanc de Blancs Grand Cru 2012,Spiritueux,Champagne,75cl,publish,True,2021-07-18,0,
+13957,Thierry Germain Saumur-Champigny Franc De Pied 2017,Vin,Vin,75cl,publish,True,2022-11-26,0,
+13958,Thierry Germain Saumur-Champigny La Marginale 2017,Vin,Vin,75cl,publish,True,2022-11-26,3,4.5
+13959,Thierry Germain Saumur-Champigny Terres Chaudes 2021,Vin,Vin,75cl,publish,True,2022-11-26,5,4.1
+13965,Thierry Germain Saumur-Champigny Outre Terre 2017,Vin,Vin,75cl,publish,True,2022-11-26,1,3.0
+13969,Thierry Germain Saumur-Champigny Clos de l'Echelier 2017,Vin,Vin,75cl,publish,True,2022-11-26,2,3.2
+13982,Lucien Boillot Puligny-Montrachet 1er Cru Les Perrières 2016,Vin,Vin,75cl,publish,True,2022-11-26,0,
+13996,Domaine des Comtes Lafon Volnay 1er Cru Santenots du Milieu 2020,Vin,Vin,75cl,publish,True,2021-07-25,0,
+14000,Marc Colin Et Fils Chassagne-Montrachet Blanc Les Vide-Bourses 1er Cru 2022,Vin,Vin,75cl,publish,True,2022-04-13,2,4.0
+14089,Stéphane Tissot Arbois Blanc La Mailloche 2016,Vin,Vin,75cl,publish,True,2021-06-08,3,4.4
+14090,Stéphane Tissot Côtes du Jura Sursis 2021,Vin,Vin,75cl,publish,True,2021-06-08,0,
+14092,Stéphane Tissot Arbois Blanc Savagnin 2015,Vin,Vin,75cl,publish,True,2021-06-08,3,4.8
+14095,Stéphane Tissot Arbois Pinot Noir Sous La Tour 2022,Vin,Vin,75cl,publish,True,2021-03-28,0,
+14099,Stéphane Tissot Arbois Trousseau Singulier 2021,Vin,Vin,75cl,publish,True,2021-03-28,0,
+14100,Stéphane Tissot Arbois Trousseau Amphore 2021,Vin,Vin,75cl,publish,True,2021-06-08,0,
+14101,Stéphane Tissot Arbois Vin Jaune En Spois 2011,Vin,Vin,62cl,publish,True,2021-06-08,1,3.7
+14106,Stéphane Tissot Château-Chalon 2011,Vin,Vin,62cl,publish,True,2021-06-08,1,3.7
+14141,Australie Maverick Trial Hill Riesling 2010,Vin,Vin,75cl,publish,True,2022-09-06,4,5.0
+14149,Liban Vallée de la Békaa Château Marsyas 2012,Vin,Vin,75cl,publish,True,2022-09-01,2,4.7
+14184,Domaine de Montgilet Coteaux de l'Aubance Les Trois Schistes 2016,Vin,Vin,75cl,publish,True,2022-04-18,0,
+14192,Château de la Selve Coteaux de l'Ardèche Rouge Serre de Berty 2014,Vin,Vin,75cl,publish,True,2022-10-09,6,4.7
+14220,Domaine Des Croix Corton Charlemagne Grand Cru 2022,Vin,Vin,75cl,publish,True,2022-05-15,1,3.1
+14241,Albert Mann Gewurztraminer Vendanges Tardives Altenbourg 2015,Vin,Vin,75cl,publish,True,2021-01-31,0,
+14253,Domaine Huet Vouvray Haut-Lieu Sec 2021,Vin,Vin,75cl,publish,True,2022-02-20,3,3.9
+14265,Darnley's London Dry Gin Spiced,Spiritueux,Gin,70cl,publish,True,2020-04-04,0,
+14300,Clos du Mont-Olivet Vin de France La Sabonite,Vin,Vin,75cl,publish,True,2022-04-19,8,4.2
+14302,Château de La Liquière Pays d'Hérault Blanc A Mi Chemin 2021,Vin,Vin,75cl,publish,True,2022-04-19,6,4.9
+14323,Domaine Clerget Vosne-Romanée Les Violettes 2015,Vin,Vin,75cl,publish,True,2021-02-15,0,
+14332,Le Hameau Des Ollieux Monsieur Pinot 2017,Vin,Vin,75cl,publish,True,2022-02-14,1,4.9
+14338,Maurel Pays d'Oc Cabernet-Sauvignon 2017,Vin,Vin,75cl,publish,True,2021-03-15,4,3.9
+14366,Jean-Paul Brun Beaujolais Le Ronsay 2016,Vin,Vin,75cl,publish,True,2022-04-18,5,4.4
+14371,Alphonse Mellot Sancerre Rouge La Demoiselle 2020,Vin,Vin,75cl,publish,True,2022-04-13,2,3.5
+14372,Alphonse Mellot Sancerre Rouge La Moussière 2014,Vin,Vin,75cl,publish,True,2022-04-13,1,3.6
+14374,Alphonse Mellot Coteaux Charitois Rouge Les Pénitents 2020,Vin,Vin,75cl,publish,True,2022-05-15,5,4.9
+14395,Alphonse Mellot Sancerre Blanc Edmond 2016,Vin,Vin,75cl,publish,True,2022-05-15,0,
+14429,Château Tour De Pez Saint-Estèphe 2021,Vin,Vin,75cl,publish,True,2021-03-19,16,3.6
+14451,Château Plaisance Fronton To Co Que Cal 2020,Vin,Vin,75cl,publish,True,2022-04-17,0,
+14461,Château Carbonnieux Graves Blanc 2021,Vin,Vin,75cl,publish,True,2021-03-19,0,
+14469,Parcé Frères Côtes du Roussillon Villages Hommage à Fernand 2017,Vin,Vin,75cl,publish,True,2022-09-13,1,3.9
+14474,Domino Romano Ribera Del Duero Camino Romano 2016,Vin,Vin,75cl,publish,True,2022-02-14,5,4.2
+14485,Domaine Huet Vouvray Le Mont Sec 2017,Vin,Vin,75cl,publish,True,2022-02-20,1,4.2
+14504,Bon cadeau de 25€,Offres commerciales,Offres commerciales,1,publish,True,2018-06-01,0,
+14506,Domaine Peyre Rose Clos des Cistes 2008,Vin,Vin,75cl,publish,True,2022-04-19,1,5.0
+14507,Domaine Peyre Rose Syrah Léone 2008,Vin,Vin,75cl,publish,True,2022-07-12,2,4.2
+14508,Domaine Peyre Rose Marlène N°3 2008,Vin,Vin,75cl,publish,True,2022-07-12,2,3.1
+14509,Domaine Peyre Rose Oro Blanc 2002,Vin,Vin,75cl,publish,True,2022-07-12,2,3.9
+14527,I Fabbri Chianti Classico Terra Di Lamole 2020,Vin,Vin,75cl,publish,True,2022-02-27,2,4.4
+14561,Argentine Mendoza Alamos Torrontes 2021,Vin,Vin,75cl,publish,True,2022-09-01,11,5.0
+14569,Moulin de Gassac IGP Pays d'Hérault Blanc Faune 2021,Vin,Vin,75cl,publish,True,2021-06-28,2,3.1
+14570,Moulin de Gassac IGP Pays d'Hérault Guilhem Blanc 2021,Vin,Vin,75cl,publish,True,2021-06-28,8,3.7
+14573,Moulin de Gassac IGP Pays d'Hérault Rouge Mazet du Levant 2017,Vin,Vin,75cl,publish,True,2021-06-28,0,
+14580,David Duband Morey-Saint-Denis 1er Cru Les Broc 2016,Vin,Vin,75cl,publish,True,2022-07-17,0,
+14581,David Duband Charmes-Chambertin Grand Cru 2014,Vin,Vin,75cl,publish,True,2022-07-17,0,
+14596,David Duband Chambolle-Musigny 1er Cru Les Sentiers 2022,Vin,Vin,75cl,publish,True,2021-07-23,0,
+14599,Maurice Schoech Pinot Noir Pièce de Chêne 2022,Vin,Vin,75cl,publish,True,2022-04-19,2,4.9
+14600,Maison Trimbach Riesling Grand Cru Geisberg 2012,Vin,Vin,75cl,publish,True,2021-03-26,1,4.7
+14604,Domaine Giudicelli Muscat du Cap Corse 2016,Vin,Vin,75cl,publish,True,2021-07-24,0,
+14626,Chili De Martino Gallardia Cinsault 2017,Vin,Vin,75cl,publish,True,2022-09-06,2,4.0
+14632,Jean-Paul Brun Saint-Amour 2017,Vin,Vin,75cl,publish,True,2022-04-18,6,4.9
+14647,Domaine Hauvette IGP Alpilles Dolia 2012,Vin,Vin,75cl,publish,True,2021-01-29,3,5.0
+14657,Xavier Frissant Touraine Amboise L'Orée des Frênes 2020,Vin,Vin,75cl,publish,True,2022-04-17,2,3.8
+14661,Philippe Nusswitz Duché d'Uzès Orénia Rouge Réserve 2022,Vin,Vin,75cl,publish,True,2021-01-30,2,4.0
+14676,Domaine Pellé Menetou Salon Rouge Morogues 2021,Vin,Vin,75cl,publish,True,2022-04-17,5,3.6
+14679,Domaine Saint-Nicolas Fiefs Vendéens Rouge La Grande Pièce 2013,Vin,Vin,75cl,publish,True,2022-10-09,3,4.3
+14680,Domaine Saint-Nicolas Fiefs Vendéens Blanc Le Haut des Clous 2017,Vin,Vin,75cl,publish,True,2022-04-18,1,4.5
+14692,Château Fonréaud Bordeaux Blanc Le Cygne 2022,Vin,Vin,75cl,publish,True,2021-03-19,1,3.5
+14696,Château Tour Des Gendres Bergerac Blanc Moulin Des Dames 2022,Vin,Vin,75cl,publish,True,2022-07-17,0,
+14699,Albert Mann Gewurztraminer Grand Cru Steingrubler 2022,Vin,Vin,75cl,publish,True,2022-04-17,0,
+14700,Albert Mann Pinot Gris Grand Cru Furstentum 2022,Vin,Vin,75cl,publish,True,2022-04-17,0,
+14712,Decelle-Villa Beaune Rouge 2015,Vin,Vin,75cl,publish,True,2022-10-09,0,
+14725,Parcé Frères IGP Côtes Catalanes Hommage à Fernand Blanc 2019,Vin,Vin,75cl,publish,True,2022-02-20,0,
+14729,Domaine Huet Vouvray Le Clos du Bourg Demi-Sec 2017,Vin,Vin,75cl,publish,True,2022-11-26,3,3.7
+14736,"""Gilles Robin Crozes-Hermitage Rouge """"1920"""" 2016""",Vin,Vin,75cl,publish,True,2021-01-31,0,
+14746,Domaine Schoenheitz Gewurztraminer Lisenberg 2015,Vin,Vin,75cl,publish,True,2022-04-17,3,4.1
+14751,Planeta Sicilia Alastro 2021,Vin,Vin,75cl,publish,True,2022-02-13,3,3.3
+14756,Château Cordet Margaux 2013,Vin,Vin,75cl,publish,True,2022-06-07,2,4.5
+14768,Cognac Frapin 1270,Spiritueux,Cognac,70cl,publish,True,2020-03-22,3,3.8
+14773,Wemyss Malts Single Cask Scotch Whisky Chai Caramel Latte 2002 Craigellachie,Spiritueux,Whisky,70cl,publish,True,2020-04-04,3,3.3
+14774,Wemyss Malts Single Cask Scotch Whisky Chocolate Moka Cake 2005 Strathclyde,Spiritueux,Whisky,70cl,publish,True,2020-04-04,1,4.2
+14775,Wemyss Malts Single Cask Scotch Whisky Choc 'n' Nut Pretzel 2001 Bunnahabhain,Spiritueux,Whisky,70cl,publish,True,2020-04-04,1,4.0
+14797,Gilles Robin Cornas 2016,Vin,Vin,75cl,publish,True,2021-06-08,0,
+14800,Emile Boeckel Pinot Noir Terres Rouges 2016,Vin,Vin,75cl,publish,True,2022-02-13,0,
+14802,Domaine Des Croix Beaune 1er Cru Les Cent Vignes 2021,Vin,Vin,75cl,publish,True,2022-05-15,0,
+14805,Domaine Des Croix Corton Grand Cru Les Grèves 2021,Vin,Vin,75cl,publish,True,2022-05-15,0,
+14809,La Rectorie Banyuls Léon Parcé 2022,Vin,Vin,50cl,publish,True,2022-09-13,6,3.4
+14819,Domaine Chambeyron Vin de Pays des Collines Rhodaniennes Viognier 2022,Vin,Vin,75cl,publish,True,2022-10-31,8,3.8
+14827,Marc Colin Et Fils Chassagne-Montrachet Blanc Les Caillerets 1er Cru 2016,Vin,Vin,75cl,publish,True,2022-11-26,0,
+14828,Marc Colin Et Fils Chassagne-Montrachet Blanc Les Vide-Bourses 1er Cru 2022,Vin,Vin,75cl,publish,True,2022-11-26,2,5.0
+14839,Château Tour Des Gendres Bergerac Blanc Cuvée Des Conti 2017,Vin,Vin,75cl,publish,True,2022-07-17,0,
+14844,Albert Boxler Pinot Gris Réserve 2016,Vin,Vin,75cl,publish,True,2021-01-15,0,
+14845,"""Albert Boxler Pinot Noir """"S"""" 2022""",Vin,Vin,75cl,publish,True,2021-01-15,0,
+14855,Albert Boxler Chasselas 2016,Vin,Vin,75cl,publish,True,2021-01-15,2,4.9
+14856,Albert Boxler Crémant d'Alsace Brut 2014,Vin,Vin,75cl,publish,True,2021-01-15,2,4.1
+14864,I Fabbri Chianti Classico Lamole 2017,Vin,Vin,75cl,publish,True,2022-02-27,5,3.1
+14865,I Fabbri Chianti Classico Riserva 2015,Vin,Vin,75cl,publish,True,2022-02-27,3,3.2
+14897,Gratavinum Priorat GV5 2011,Vin,Vin,75cl,publish,True,2022-04-24,0,
+14899,Christophe Pichon Saint-Joseph Blanc 2021,Vin,Vin,75cl,publish,True,2021-05-07,4,4.2
+14905,Emile Boeckel Pinot Gris Grand Cru Zotzenberg 2022,Vin,Vin,75cl,publish,True,2022-02-13,1,3.8
+14912,Domaine Weinbach Pinot Blanc 2021,Vin,Vin,75cl,publish,True,2021-01-15,7,3.5
+14915,Domaine Weinbach Gewurztraminer Grand Cru Furstentum SGN 2010 1/2,Vin,Vin,"37,5cl",publish,True,2021-01-15,2,3.2
+14923,Champagne Gosset Célébris Vintage 2007,Spiritueux,Champagne,75cl,publish,True,2019-06-28,3,5.0
+14930,Château Lafont Menaut Pessac-Leognan Blanc 2017,Vin,Vin,75cl,publish,True,2022-06-07,8,3.3
+14941,Elian Daros Côtes du Marmandais Coucou Blanc 2016,Vin,Vin,75cl,publish,True,2022-02-13,9,3.5
+14944,Elian Daros Côtes du Marmandais Le Vignoble d'Elian 2022,Vin,Vin,75cl,publish,True,2022-02-13,7,4.7
+14945,Chermette Domaine du Vissoux Beaujolais Blanc Collonge 2017,Vin,Vin,75cl,publish,True,2022-02-27,7,4.0
+14950,François Baur Pinot Noir Schlittweg 2021,Vin,Vin,75cl,publish,True,2022-04-18,5,3.3
+14955,Château Le Puy Bordeaux Côtes-de-Francs Emilien 2016,Vin,Vin,75cl,publish,True,2021-03-19,0,
+14975,Pierre Gaillard Condrieu 2018,Vin,Vin,75cl,publish,True,2022-02-12,1,3.2
+14977,Pierre Gaillard Côtes-du-Rhône Blanc Les Gendrines 2018,Vin,Vin,75cl,publish,True,2022-02-12,3,4.7
+14980,Pierre Gaillard Côte Rôtie Esprit de Blonde 2017,Vin,Vin,75cl,publish,True,2022-02-12,2,4.8
+14981,Saumaize-Michelin Mâcon Vergisson Sur La Roche 2021,Vin,Vin,75cl,publish,True,2022-05-11,9,4.3
+14982,François Baur Gewurztraminer Herrenweg de Turckheim 2022,Vin,Vin,75cl,publish,True,2021-01-31,2,4.1
+14983,Coteaux Champenois Egly-Ouriet Ambonnay Rouge 2022,Spiritueux,Champagne,75cl,publish,True,2019-03-28,3,3.5
+15004,Albert Mann Gewurztraminer 2021,Vin,Vin,75cl,publish,True,2022-04-17,4,3.1
+15022,Oratoire Saint Martin Cairanne Rouge Les Douyes 2022,Vin,Vin,75cl,publish,True,2022-02-12,2,4.7
+15026,Domaine de l'Hortus Pays de l'Hérault Le Loup Dans La Bergerie 2018,Vin,Vin,75cl,publish,True,2021-02-05,1,4.6
+15030,Gilbert Picq Chablis 2021,Vin,Vin,75cl,publish,True,2022-04-13,14,3.1
+15032,Domaine Saint-Denis Bourgogne Rouge Le Clos 2021,Vin,Vin,75cl,publish,True,2022-02-20,1,4.3
+15033,Domaine Saint-Denis Mâcon Chardonnay 2017,Vin,Vin,75cl,publish,True,2022-02-20,0,
+15035,Philippe Alliet Chinon Rouge Coteau de Noiré 2016,Vin,Vin,75cl,publish,True,2021-01-31,1,3.1
+15036,Domaine de l'Ecu Muscadet Gneiss 2020,Vin,Vin,75cl,publish,True,2021-01-31,8,4.2
+15038,Gilbert Picq Chablis Vieilles Vignes 2017,Vin,Vin,75cl,publish,True,2022-04-13,2,5.0
+15047,Domaine La Croix Belle Côtes de Thongue Rouge Le Champ du Coq 2022,Vin,Vin,75cl,publish,True,2022-05-17,1,5.0
+15070,Domaine des Comtes Lafon Volnay 1er Cru Champans 2016,Vin,Vin,75cl,publish,True,2021-07-25,1,3.1
+15072,Domaine des Comtes Lafon Volnay 1er Cru Santenots du Milieu 2016,Vin,Vin,75cl,publish,True,2021-07-25,0,
+15073,Domaine des Comtes Lafon Monthélie 1er Cru Les Duresses 2017,Vin,Vin,75cl,publish,True,2022-07-17,0,
+15075,Parés Baltà Penedès Indigena 2017,Vin,Vin,75cl,publish,True,2022-02-14,5,5.0
+15080,Château Tour De Pez Saint-Estèphe Les Hauts de Pez 2016,Vin,Vin,75cl,publish,True,2021-03-19,7,4.7
+15095,Chili Errazuriz Cabernet Sauvignon 2022,Vin,Vin,75cl,publish,True,2022-09-06,7,3.3
+15106,Domaine Rouge Garance Côtes du Rhône Blanc De Garance 2018,Vin,Vin,75cl,publish,True,2022-05-17,1,3.3
+15116,Triennes IGP Méditerranée Blanc Sainte Fleur 2018,Vin,Vin,75cl,publish,True,2021-02-15,3,3.0
+15120,Domaine de l'Idylle Savoie Cruet 2018,Vin,Vin,75cl,publish,True,2022-02-28,2,3.6
+15125,Domaine Clerget Chambolle-Musigny 2014,Vin,Vin,75cl,publish,True,2021-02-15,0,
+15126,Domaine Clerget Echezeaux Grand Cru En Orveaux 2020,Vin,Vin,75cl,publish,True,2021-07-23,2,4.5
+15127,Domaine Clerget Chambolle-Musigny Les Charmes 2020,Vin,Vin,75cl,publish,True,2021-02-15,2,4.1
+15134,Christophe Pichon Condrieu 2021,Vin,Vin,75cl,publish,True,2021-05-07,3,3.4
+15136,Domaine Bulliat Beaujolais Villages Bibine 2018,Vin,Vin,75cl,publish,True,2022-02-27,7,3.4
+15138,Domaine Bulliat Moulin-à-Vent 2017,Vin,Vin,75cl,publish,True,2022-10-09,2,4.1
+15140,Elian Daros Côtes du Marmandais Abouriou 2022,Vin,Vin,75cl,publish,True,2022-02-13,2,3.3
+15141,Elian Daros Côtes du Marmandais Le Vin Est Une Fête 2017,Vin,Vin,75cl,publish,True,2022-02-13,4,4.2
+15145,François Bergeret Hautes Côtes de Beaune Rouge 2017,Vin,Vin,75cl,publish,True,2022-04-13,2,4.5
+15146,François Bergeret Hautes Côtes de Beaune Vieilles Vignes Rondo 2021,Vin,Vin,75cl,publish,True,2022-04-13,3,4.2
+15147,Catherine et Claude Maréchal Ladoix Rouge Les Chaillots 2017,Vin,Vin,75cl,publish,True,2022-04-13,3,3.0
+15148,Catherine et Claude Maréchal Savigny-Lès-Beaune Rouge 2022,Vin,Vin,75cl,publish,True,2022-04-13,1,4.3
+15149,Catherine et Claude Maréchal Volnay 2021,Vin,Vin,75cl,publish,True,2022-04-13,0,
+15155,La Préceptorie Maury Rouge Cuvée Aurélie 2017,Vin,Vin,75cl,publish,True,2022-09-13,8,4.3
+15161,Le Pas de l'Escalette Terrasses du Larzac Le Pas de D. 2017,Vin,Vin,75cl,publish,True,2021-07-30,4,4.6
+15162,Le Pas de l'Escalette IGP Hérault Ze Cinsault 2021,Vin,Vin,75cl,publish,True,2021-07-30,5,3.9
+15163,Le Pas de l'Escalette Terrasses du Larzac Les Frieys 2021,Vin,Vin,75cl,publish,True,2021-07-30,2,4.2
+15178,Camille Giroud Santenay Blanc 2021,Vin,Vin,75cl,publish,True,2021-03-13,0,
+15179,Camille Giroud Auxey-Duresses Blanc 2017,Vin,Vin,75cl,publish,True,2021-03-13,0,
+15180,Camille Giroud Santenay Rouge 2016,Vin,Vin,75cl,publish,True,2021-03-13,0,
+15183,Camille Giroud Maranges Rouge 1er Cru Le Croix Moines 2016,Vin,Vin,75cl,publish,True,2021-03-13,0,
+15184,Camille Giroud Santenay Rouge 1er Cru Clos Rousseau 2022,Vin,Vin,75cl,publish,True,2021-03-13,1,3.4
+15185,Camille Giroud Clos de Vougeot 2022,Vin,Vin,75cl,publish,True,2021-03-13,1,4.0
+15196,Domaine Schoenheitz Pinot Blanc Val Saint Grégoire 2017,Vin,Vin,75cl,publish,True,2022-04-17,3,4.3
+15201,Gilles Robin Saint-Joseph Rouge André Péalat 2010,Vin,Vin,75cl,publish,True,2021-06-08,2,4.5
+15202,Thierry Germain Saumur-Champigny Cuvée Domaine 2018,Vin,Vin,75cl,publish,True,2022-11-26,4,4.5
+15204,Thierry Germain Saumur-Champigny La Marginale 2018,Vin,Vin,75cl,publish,True,2022-01-18,2,3.4
+15205,Thierry Germain Saumur-Champigny Les Mémoires 2018,Vin,Vin,75cl,publish,True,2022-01-18,2,3.6
+15206,Thierry Germain Saumur Blanc L'Insolite 2018,Vin,Vin,75cl,publish,True,2022-04-17,1,4.3
+15213,Domaine de l'Ecu Muscadet Classic 2018,Vin,Vin,75cl,publish,True,2022-02-16,10,3.3
+15227,Kingsbarns Distillery Lowland Single Malt Whisky,Spiritueux,Whisky,70cl,publish,True,2020-04-04,0,
+15229,Château La Tour l'Aspic Pauillac 2014,Vin,Vin,75cl,publish,True,2022-06-07,1,4.9
+15237,Maison Trimbach Riesling 2017,Vin,Vin,75cl,publish,True,2021-03-26,2,3.8
+15238,Maison Trimbach Muscat Réserve 2017,Vin,Vin,75cl,publish,True,2021-03-26,2,3.9
+15240,Maison Trimbach Riesling Cuvée Frédéric Emile 2012,Vin,Vin,75cl,publish,True,2021-03-26,3,3.6
+15241,Maison Trimbach Riesling Grand Cru Schlossberg 2020,Vin,Vin,75cl,publish,True,2021-03-26,0,
+15254,Camille Giroud Marsannay Rouge Les Longeroies 2022,Vin,Vin,75cl,publish,True,2021-03-13,2,3.7
+15256,Château Simone Palette Rouge 2015,Vin,Vin,75cl,publish,True,2022-03-10,0,
+15261,La Cotelleraie Saint-Nicolas-de-Bourgueil La Croisée 2018,Vin,Vin,75cl,publish,True,2022-02-16,5,3.5
+15264,Decelle-Villa Auxey-Duresses Blanc 2017,Vin,Vin,75cl,publish,True,2021-03-13,3,3.8
+15269,Pierre Gaillard Côte Rôtie Rose Pourpre 2017,Vin,Vin,75cl,publish,True,2022-02-12,2,3.5
+15280,Domaine Rotier Gaillac Blanc Doux Les Gravels 2016,Vin,Vin,75cl,publish,True,2022-04-17,14,4.5
+15281,Domaine Rotier Gaillac Rouge L'Ame 2022,Vin,Vin,75cl,publish,True,2022-04-17,2,4.5
+15282,Domaine Rotier Gaillac Rouge Les Gravels 2022,Vin,Vin,75cl,publish,True,2022-04-17,2,4.7
+15283,Domaine Rotier Gaillac Rouge Renaissance 2016,Vin,Vin,75cl,publish,True,2022-04-17,3,3.2
+15292,Domaine Hauvette IGP Alpilles Jaspe 2017,Vin,Vin,75cl,publish,True,2022-02-28,2,3.5
+15296,Pierre Jean Villa Saint-Joseph Rouge Tildé 2017,Vin,Vin,75cl,publish,True,2022-02-08,0,
+15298,Pierre Jean Villa Saint-Joseph Préface 2018,Vin,Vin,75cl,publish,True,2022-02-08,2,3.1
+15300,Pierre Jean Villa Crozes-Hermitage Accroche Coeur 2018,Vin,Vin,75cl,publish,True,2022-02-08,4,4.1
+15303,Pierre Jean Villa Saint-Joseph Saut De l'Ange 2018,Vin,Vin,75cl,publish,True,2022-02-12,2,4.0
+15306,Pierre Martin Sancerre Chavignol Rouge 2017,Vin,Vin,75cl,publish,True,2022-02-16,2,3.5
+15307,Philippe Nusswitz Duché d'Uzès Orénia Rouge 2021,Vin,Vin,75cl,publish,True,2022-05-03,5,3.1
+15310,Parcé Frères Côtes du Roussillon Villages Zoé Rouge 2018,Vin,Vin,75cl,publish,True,2022-02-20,15,4.4
+15315,Domaine de Montgilet Anjou Blanc 2022,Vin,Vin,75cl,publish,True,2022-04-18,0,
+15316,Maurice Schoech Pinot Noir 2018,Vin,Vin,75cl,publish,True,2022-04-19,1,3.0
+15318,I Fabbri Chianti Classico Gran Selezione 2020,Vin,Vin,75cl,publish,True,2021-04-25,1,5.0
+15324,Planeta Sicilia Chardonnay 2017,Vin,Vin,75cl,publish,True,2021-07-26,3,4.1
+15325,Agnès Levet Côte Rôtie Améthyste 2021,Vin,Vin,75cl,publish,True,2021-03-27,0,
+15328,Agnès Levet Côte Rôtie Maestria 2017,Vin,Vin,75cl,publish,True,2021-03-27,2,4.9
+15329,Agnès Levet Côte Rôtie Péroline 2021,Vin,Vin,75cl,publish,True,2021-03-27,0,
+15337,Oratoire Saint Martin Cairanne Blanc Haut-Coustias 2021,Vin,Vin,75cl,publish,True,2022-05-17,15,5.0
+15338,Oratoire Saint Martin Cairanne Blanc Réserve des Seigneurs 2018,Vin,Vin,75cl,publish,True,2022-05-17,4,4.3
+15339,Zind-Humbrecht Pinot Gris Roche Calcaire 2021,Vin,Vin,75cl,publish,True,2022-02-13,5,4.1
+15341,Zind-Humbrecht Zind 2017,Vin,Vin,75cl,publish,True,2022-02-13,3,3.0
+15342,Zind-Humbrecht Muscat Turckheim 2016,Vin,Vin,75cl,publish,True,2021-04-25,3,4.4
+15343,Albert Mann Pinot Noir Clos de la Faille 2017,Vin,Vin,75cl,publish,True,2021-04-06,1,3.0
+15344,Albert Mann Pinot Noir Les Saintes Claires 2021,Vin,Vin,75cl,publish,True,2022-07-31,0,
+15345,Albert Mann Pinot Noir Grand P 2017,Vin,Vin,75cl,publish,True,2022-07-31,2,4.8
+15346,Albert Mann Pinot Noir Grand H 2017,Vin,Vin,75cl,publish,True,2022-07-31,2,4.5
+15349,Albert Mann Muscat 2018,Vin,Vin,75cl,publish,True,2022-04-17,11,4.8
+15351,Albert Mann Riesling Grand Cru Furstentum 2017,Vin,Vin,75cl,publish,True,2021-04-06,2,3.2
+15353,Zind-Humbrecht Riesling Herrenweg de Turckheim 2017,Vin,Vin,75cl,publish,True,2022-02-13,3,4.2
+15360,Domaine Huet Vouvray Pétillant Brut 2014,Vin,Vin,75cl,publish,True,2021-01-31,2,5.0
+15361,Domaine Schoenheitz Muscat 2017,Vin,Vin,75cl,publish,True,2022-04-17,5,4.7
+15369,Triennes IGP Méditerranée Rouge Les Auréliens 2016,Vin,Vin,75cl,publish,True,2021-02-15,4,4.9
+15373,Planeta Sicilia La Segreta Rosso 2017,Vin,Vin,75cl,publish,True,2022-02-13,8,3.3
+15375,Planeta Sicilia Plumbago 2021,Vin,Vin,75cl,publish,True,2022-02-13,2,4.6
+15378,Paul Ginglinger Pinot Noir Les Rocailles 2016,Vin,Vin,75cl,publish,True,2022-02-13,5,4.7
+15382,Zind-Humbrecht Riesling Grand Cru Rangen De Thann Clos Saint-Urbain 2021,Vin,Vin,75cl,publish,True,2022-02-13,0,
+15399,Château Peymartin Saint-Julien 2014,Vin,Vin,75cl,publish,True,2021-03-19,4,3.2
+15402,La Cotelleraie Saint-Nicolas-de-Bourgueil Le Vau Jaumier 2016,Vin,Vin,75cl,publish,True,2022-04-17,4,3.4
+15403,Mérieau Touraine L'Arpent des Vaudons 2018,Vin,Vin,75cl,publish,True,2022-02-16,17,4.5
+15404,Vincent Carême Vouvray Sec 2018,Vin,Vin,75cl,publish,True,2022-04-17,0,
+15413,Mas Laval Terrasses du Larzac La Grande Cuvée 2022,Vin,Vin,75cl,publish,True,2022-02-15,2,4.8
+15414,Mas Laval IGP Pays d'Hérault Les Pampres Rouges 2021,Vin,Vin,75cl,publish,True,2022-02-15,5,3.8
+15415,Mas Laval IGP Pays d'Hérault Les Pampres Blancs 2018,Vin,Vin,75cl,publish,True,2022-02-15,4,3.9
+15425,Domaine La Croix Belle Côtes de Thongue Rouge La Caringole 2018,Vin,Vin,75cl,publish,True,2022-05-17,4,3.5
+15426,Domaine de Montcalmès Terrasses du Larzac Rouge 2017,Vin,Vin,75cl,publish,True,2022-04-11,1,4.0
+15428,Domaine Saint-Denis Mâcon Lugny 2017,Vin,Vin,75cl,publish,True,2022-02-20,2,3.5
+15429,Domaine de Montgilet Coteaux de l'Aubance 2017,Vin,Vin,75cl,publish,True,2022-04-18,5,4.8
+15432,Domaine de Vaccelli AOP Ajaccio Rouge Granit 2022,Vin,Vin,75cl,publish,True,2021-04-17,2,3.4
+15434,La Préceptorie Côtes du Roussillon Blanc Terres Nouvelles 2018,Vin,Vin,75cl,publish,True,2022-01-04,13,5.0
+15436,Domaine Augustin Collioure Rouge Adéodat 2017,Vin,Vin,75cl,publish,True,2022-02-20,1,4.6
+15440,Domaine des Bosquets Gigondas 2022,Vin,Vin,75cl,publish,True,2022-02-12,8,3.2
+15441,Château de La Liquière Faugères 2017,Vin,Vin,75cl,publish,True,2022-02-15,3,3.1
+15444,Gilles Robin Crozes-Hermitage Blanc Les Marelles 2018,Vin,Vin,75cl,publish,True,2022-02-12,3,3.7
+15448,Maurice Schoech Pinot Auxerrois Vieilles Vignes 2018,Vin,Vin,75cl,publish,True,2022-04-19,2,4.9
+15452,Gilbert Picq Chablis Vosgros 1er Cru 2021,Vin,Vin,75cl,publish,True,2022-04-13,0,
+15456,Domaine La Croix Belle Côtes de Thongue Blanc Champ des Lys 2018,Vin,Vin,75cl,publish,True,2022-05-17,12,4.0
+15457,Domaine de Montcalmès Coteaux du Languedoc Blanc 2017,Vin,Vin,75cl,publish,True,2022-04-12,3,3.2
+15461,Argentine Mendoza Alamos Malbec 2018,Vin,Vin,75cl,publish,True,2022-02-16,0,
+15462,Chili Valdivieso Merlot 2017,Vin,Vin,75cl,publish,True,2022-09-06,1,3.9
+15465,Albert Mann Crémant d'Alsace Extra Brut 2017,Vin,Vin,75cl,publish,True,2022-04-17,7,3.6
+15466,Albert Mann Pinot Gris Cuvée Albert 2017,Vin,Vin,75cl,publish,True,2022-04-17,2,3.8
+15471,Château d'Arcole Saint-Emilion Grand Cru 2016,Vin,Vin,75cl,publish,True,2021-03-19,1,3.3
+15473,Marc Colin Et Fils Chassagne-Montrachet 1er Cru Les Champs Gain 2017,Vin,Vin,75cl,publish,True,2022-01-03,1,4.6
+15475,Marc Colin Et Fils Chassagne-Montrachet Rouge Vieilles Vignes 2017,Vin,Vin,75cl,publish,True,2022-04-13,1,4.1
+15476,Marc Colin Et Fils Chassagne-Montrachet Blanc Margot 2017,Vin,Vin,75cl,publish,True,2022-04-13,1,4.3
+15478,Marc Colin Et Fils Saint-Aubin Blanc En Montceau 2017,Vin,Vin,75cl,publish,True,2022-04-13,2,3.1
+15479,Marc Colin Et Fils Saint-Aubin 1er Cru La Chatenière 2017,Vin,Vin,75cl,publish,True,2022-01-03,0,
+15480,Marc Colin Et Fils Saint-Aubin Blanc Luce 2021,Vin,Vin,75cl,publish,True,2022-02-16,0,
+15481,Marc Colin Et Fils Santenay Rouge 2017,Vin,Vin,75cl,publish,True,2022-10-09,3,4.7
+15482,Parés Baltà Penedès Calcari 2018,Vin,Vin,75cl,publish,True,2022-02-14,5,3.4
+15486,Château de Villeneuve Saumur-Champigny Clos de la Bienboire 2018,Vin,Vin,75cl,publish,True,2021-06-04,15,4.1
+15487,Château de Villeneuve Saumur-Champigny 2017,Vin,Vin,75cl,publish,True,2021-06-04,1,5.0
+15489,Château de Villeneuve Saumur-Champigny Le Grand Clos 2017,Vin,Vin,75cl,publish,True,2021-06-04,0,
+15490,Gilles Robin Crozes-Hermitage Rouge Albéric 2017,Vin,Vin,75cl,publish,True,2022-02-12,1,4.8
+15525,Domaine Pellé Menetou Salon Blanc Morogues 2018,Vin,Vin,75cl,publish,True,2022-04-17,3,4.9
+15526,Domaine Pellé Menetou Salon Blanc Les Vignes de Ratier 2018,Vin,Vin,75cl,publish,True,2022-10-09,3,3.3
+15527,Domaine Pellé Menetou Salon Rouge Les Cris 2015,Vin,Vin,75cl,publish,True,2022-04-17,6,3.0
+15530,Alain Graillot Crozes-Hermitage Blanc 2018,Vin,Vin,75cl,publish,True,2022-05-17,2,3.2
+15531,Alain Graillot Crozes-Hermitage Rouge 2021,Vin,Vin,75cl,publish,True,2022-05-17,3,4.2
+15533,Alain Graillot Crozes-Hermitage Rouge La Guiraude 2016,Vin,Vin,75cl,publish,True,2022-05-17,0,
+15539,Clos du Mont-Olivet Vins de Pays du Gard Confluence 2017,Vin,Vin,75cl,publish,True,2022-01-18,2,3.5
+15554,Marcel Richaud Rasteau Rouge 2017,Vin,Vin,75cl,publish,True,2022-05-17,2,3.5
+15561,Maurel Pays d'Oc Merlot 2018,Vin,Vin,75cl,publish,True,2021-03-15,4,3.7
+15564,Paul Ginglinger Pinot Gris Grand Cru Eichberg 2020,Vin,Vin,75cl,publish,True,2022-02-13,2,4.1
+15566,Triennes IGP Méditerranée Rouge Saint Auguste 2022,Vin,Vin,75cl,publish,True,2021-02-15,1,4.8
+15567,Domaine de La Tour Du Bon Bandol Rouge En Sol 2021,Vin,Vin,75cl,publish,True,2022-02-28,0,
+15574,Domaine de l'Ancienne Cure Bergerac Blanc Sec L'Abbaye 2016,Vin,Vin,75cl,publish,True,2021-04-18,6,3.5
+15575,Château Plaisance Fronton Rouge 2017,Vin,Vin,75cl,publish,True,2022-04-17,1,4.5
+15576,Camin Larredya Jurançon Sec La Part Davant 2018,Vin,Vin,75cl,publish,True,2022-04-18,7,4.5
+15577,Domaine Labranche Laffont Madiran Tradition 2022,Vin,Vin,75cl,publish,True,2021-04-18,1,3.2
+15582,Cosse-Maisonneuve Cahors Le Sid 2014,Vin,Vin,75cl,publish,True,2022-04-17,3,3.2
+15583,Domaine de l'Hortus Val de Montferrand La Bergerie Blanc 2018,Vin,Vin,75cl,publish,True,2022-02-14,3,3.0
+15605,Château de La Liquière Faugères Cistus Rouge 2017,Vin,Vin,75cl,publish,True,2022-02-15,4,4.7
+15612,Jean-Baptiste Arena Patrimonio Rouge Grotte Di Sole 2018,Vin,Vin,75cl,publish,True,2022-05-15,3,4.4
+15613,Antoine-Marie Arena Patrimonio Hauts de Carco 2018,Vin,Vin,75cl,publish,True,2022-05-15,0,
+15614,Antoine-Marie Arena Vin de France Bianco Gentile 2018,Vin,Vin,75cl,publish,True,2022-05-15,0,
+15615,Jean-Baptiste Arena Patrimonio Blanc Morta Maio,Vin,Vin,75cl,publish,True,2022-05-15,2,3.2
+15621,Domaine Giudicelli Vin de France Eté Rouge 2018,Vin,Vin,75cl,publish,True,2022-04-12,8,5.0
+15629,Domaine de l'Hortus Pic Saint-Loup La Bergerie Rouge 2018,Vin,Vin,75cl,publish,True,2022-02-14,2,4.0
+15631,Thibaud Boudignon Anjou Blanc 2018,Vin,Vin,75cl,publish,True,2021-02-21,2,3.0
+15647,Saumaize-Michelin Pouilly-Fuissé Ampélopsis 2022,Vin,Vin,75cl,publish,True,2022-01-04,1,3.5
+15648,Champagne Mailly Grand Cru Extra Brut Millésimé 2012,Spiritueux,Champagne,75cl,publish,True,2021-02-13,3,4.5
+15649,La Préceptorie Maury Sec Rouge Copain Comme Cochon 2018,Vin,Vin,75cl,publish,True,2022-09-13,7,3.1
+15654,Borie de Maurel Minervois Blanc La Belle Aude 2018,Vin,Vin,75cl,publish,True,2021-09-10,5,3.0
+15655,Mas de Daumas Gassac IGP Saint-Guilhem-le-Désert Blanc 2019,Vin,Vin,75cl,publish,True,2022-02-15,2,3.6
+15656,Mas de Daumas Gassac IGP Saint-Guilhem-le-Désert 2018,Vin,Vin,75cl,publish,True,2022-02-15,0,
+15657,Domaine Schoenheitz Pinot Gris Herrenreben 2021,Vin,Vin,75cl,publish,True,2022-04-17,3,4.4
+15658,Domaine Schoenheitz Pinot Noir Herrenreben 2021,Vin,Vin,75cl,publish,True,2022-04-17,2,3.1
+15659,Catherine et Claude Maréchal Chorey-Lès-Beaune 2021,Vin,Vin,75cl,publish,True,2022-04-13,0,
+15660,Catherine et Claude Maréchal Pommard La Chanière 2016,Vin,Vin,75cl,publish,True,2022-04-13,0,
+15661,Catherine et Claude Maréchal Savigny-Lès-Beaune Rouge 2017,Vin,Vin,75cl,publish,True,2022-02-22,1,3.5
+15662,Chermette Domaine du Vissoux Beaujolais Griottes 2018,Vin,Vin,75cl,publish,True,2022-02-27,17,3.1
+15663,Chermette Domaine du Vissoux Brouilly Pierreux 2018,Vin,Vin,75cl,publish,True,2022-02-27,11,4.2
+15664,Chermette Domaine du Vissoux Fleurie Poncié 2018,Vin,Vin,75cl,publish,True,2022-02-27,2,3.3
+15665,Chermette Domaine du Vissoux Moulin à Vent Les Trois Roches 2018,Vin,Vin,75cl,publish,True,2022-02-27,4,5.0
+15667,Domaine Schoenheitz Crémant d'Alsace Mémoire de Granit Extra Brut,Vin,Vin,75cl,publish,True,2022-04-17,3,3.2
+15668,Planeta Sicilia La Segreta Bianco 2017,Vin,Vin,75cl,publish,True,2022-02-13,4,4.4
+15669,Clos du Mont-Olivet Châteauneuf-du-Pape 2007,Vin,Vin,75cl,publish,True,2022-06-09,3,4.7
+15670,Domaine Schoenheitz Pinot Noir Val Saint Grégoire 2017,Vin,Vin,75cl,publish,True,2022-04-17,3,3.7
+15672,Domaine de l'Ecu Muscadet Granite 2018,Vin,Vin,75cl,publish,True,2022-02-16,2,3.6
+15674,Domaine des Terres d'Ocre Saint-Pourçain Blanc Instant T 2018,Vin,Vin,75cl,publish,True,2021-01-31,17,3.9
+15675,Paul Ginglinger Pinot Gris Les Prelats 2018,Vin,Vin,75cl,publish,True,2022-02-13,0,
+15676,Paul Ginglinger Gewurztraminer Wahlenbourg 2017,Vin,Vin,75cl,publish,True,2022-02-13,1,4.5
+15677,Argentine Alamos Catena Malbec 2017,Vin,Vin,75cl,publish,True,2022-09-01,6,4.3
+15678,Tempier Bandol Blanc 2018,Vin,Vin,75cl,publish,True,2021-11-02,1,3.6
+15683,Emile Boeckel Riesling Brandluft 2018,Vin,Vin,75cl,publish,True,2022-02-13,5,3.6
+15688,Château Saransot-Dupré Listrac-Médoc 2022,Vin,Vin,75cl,publish,True,2021-03-19,6,3.1
+15690,Château de Cazeneuve Languedoc Blanc 2022,Vin,Vin,75cl,publish,True,2022-02-27,8,4.4
+15704,Decelle-Villa Saint-Aubin 1er Cru Sous Roche Dumay 2015,Vin,Vin,75cl,publish,True,2022-01-03,0,
+15705,Decelle-Villa Chorey-Lès-Beaune 2022,Vin,Vin,75cl,publish,True,2022-01-03,0,
+15706,Decelle-Villa Marsannay Les Longeroies 2015,Vin,Vin,75cl,publish,True,2022-01-03,0,
+15707,Decelle-Villa Chambolle-Musigny 2017,Vin,Vin,75cl,publish,True,2022-01-03,3,4.6
+15710,Lucien Boillot Gevrey Chambertin 1er Cru Les Cherbaudes 2017,Vin,Vin,75cl,publish,True,2021-10-05,2,4.2
+15711,Lucien Boillot Gevrey Chambertin Les Evocelles 2017,Vin,Vin,75cl,publish,True,2022-07-31,1,3.8
+15713,Lucien Boillot Gevrey Chambertin 2017,Vin,Vin,75cl,publish,True,2022-07-31,0,
+15714,Lucien Boillot Pommard 2017,Vin,Vin,75cl,publish,True,2022-02-16,1,3.4
+15715,Lucien Boillot Pommard 1er Cru Les Croix Noires 2017,Vin,Vin,75cl,publish,True,2022-07-31,1,3.5
+15717,Lucien Boillot Volnay 2017,Vin,Vin,75cl,publish,True,2022-02-16,3,4.7
+15718,Lucien Boillot Volnay 1er Cru Les Angles 2017,Vin,Vin,75cl,publish,True,2022-02-16,3,3.0
+15720,Lucien Boillot Nuits-Saint-Georges 1er Cru Les Pruliers 2017,Vin,Vin,75cl,publish,True,2022-02-16,2,3.1
+15729,Maurice Schoech Gewurztraminer Vendanges Tardives 2017,Vin,Vin,75cl,publish,True,2022-04-18,1,4.3
+15730,Maurice Schoech Pinot Gris Grand Cru Schlossberg 2021,Vin,Vin,75cl,publish,True,2022-04-19,4,3.3
+15731,Maurice Schoech Pinot Gris 2018,Vin,Vin,75cl,publish,True,2022-04-19,2,4.7
+15732,Maurice Schoech Riesling 2018,Vin,Vin,75cl,publish,True,2022-04-19,3,4.6
+15733,Maurice Schoech Riesling Grand Cru Kaefferkopf 2018,Vin,Vin,75cl,publish,True,2022-04-19,7,4.3
+15734,Maurice Schoech Riesling Vendanges Tardives 2017,Vin,Vin,75cl,publish,True,2022-04-19,2,5.0
+15735,Domino Romano Ribera del Duero RDR 2020,Vin,Vin,75cl,publish,True,2022-04-24,0,
+15736,Gratavinum Priorat 2?r 2021,Vin,Vin,75cl,publish,True,2022-04-24,3,3.2
+15737,Château Turcaud Bordeaux Blanc Cuvée Majeure 2018,Vin,Vin,75cl,publish,True,2022-06-02,3,4.8
+15740,Château Jean Faure Saint-Emilion Grand Cru 2020,Vin,Vin,75cl,publish,True,2022-04-25,2,3.6
+15741,Le Cèdre de Jean Faure Saint-Emilion 2022,Vin,Vin,75cl,publish,True,2022-04-25,2,3.3
+15745,Borie La Vitarèle Saint-Chinian Midi Rouge 2015,Vin,Vin,75cl,publish,True,2021-10-05,0,
+15746,Borie La Vitarèle Saint-Chinian Les Crès 2022,Vin,Vin,75cl,publish,True,2022-02-15,1,3.1
+15747,Borie La Vitarèle Saint-Chinian Les Schistes 2021,Vin,Vin,75cl,publish,True,2022-02-15,13,3.4
+15748,Tempier Bandol Rouge 2021,Vin,Vin,75cl,publish,True,2022-11-26,0,
+15753,David-Beaupère Juliénas La Bottière Vieilles Vignes 2018,Vin,Vin,75cl,publish,True,2022-10-09,2,4.9
+15755,David-Beaupère Juliénas Les Trois Verres 2018,Vin,Vin,75cl,publish,True,2022-09-01,6,3.3
+15756,David-Beaupère Juliénas Vayolette 2017,Vin,Vin,75cl,publish,True,2022-10-09,2,3.7
+15758,Xavier Frissant Touraine Amboise Chenin Les Pierres 2018,Vin,Vin,75cl,publish,True,2022-02-16,3,3.3
+15759,Xavier Frissant Touraine Amboise M de La Touche 2022,Vin,Vin,75cl,publish,True,2022-02-16,6,4.7
+15763,Domaine de la Monardière Vacqueyras Vieilles Vignes 2016,Vin,Vin,75cl,publish,True,2022-01-25,5,3.3
+15764,Domaine de la Monardière Vacqueyras Blanc Galéjade 2018,Vin,Vin,75cl,publish,True,2022-01-04,5,4.2
+15766,Domaine Labranche Laffont Madiran Vieilles Vignes 2015,Vin,Vin,75cl,publish,True,2021-04-18,5,3.8
+15767,Emile Boeckel Sylvaner Grand Cru Zotzenberg 2017,Vin,Vin,75cl,publish,True,2022-02-13,2,3.6
+15769,La Préceptorie Côtes du Roussillon Blanc Coume Marie 2018,Vin,Vin,75cl,publish,True,2022-01-04,4,3.1
+15770,La Préceptorie Côtes du Roussillon Coume Marie 2018,Vin,Vin,75cl,publish,True,2022-02-20,8,3.7
+15773,Saumaize-Michelin Pouilly-Fuissé Clos sur la Roche 2018,Vin,Vin,75cl,publish,True,2022-05-11,0,
+15774,Saumaize-Michelin Viré-Clessé 2018,Vin,Vin,75cl,publish,True,2021-03-28,7,3.1
+15775,Saumaize-Michelin Saint-Véran Les Crèches 2018,Vin,Vin,75cl,publish,True,2021-03-28,1,3.1
+15776,Saumaize-Michelin Pouilly-Fuissé Les Ronchevats 2018,Vin,Vin,75cl,publish,True,2022-05-11,0,
+15779,"""Decelle-Villa Côte de Nuits Villages """"Aux Montagnes"""" 2014""",Vin,Vin,75cl,publish,True,2022-01-03,1,3.1
+15781,Clos du Mont-Olivet Lirac Rouge 2017,Vin,Vin,75cl,publish,True,2022-01-18,1,3.0
+15783,Domaine de l'Hortus Val de Montferrand La Grande Cuvée Blanc 2018,Vin,Vin,75cl,publish,True,2022-02-14,1,3.9
+15784,Ollieux Romanis Corbières Blanc Cuvée Prestige 2018,Vin,Vin,75cl,publish,True,2022-02-14,2,4.9
+15785,Ollieux Romanis Corbières Rouge Cuvée Prestige 2017,Vin,Vin,75cl,publish,True,2022-02-14,2,3.0
+15786,Ollieux Romanis Corbières Classique 2018,Vin,Vin,75cl,publish,True,2022-02-14,1,5.0
+15787,Emile Boeckel Pinot Noir Barriques Oberpfoeller 2018,Vin,Vin,75cl,publish,True,2022-02-13,5,4.4
+15790,Weingut Besson-Strasser Zürich Räuschling 2018,Vin,Vin,75cl,publish,True,2022-01-23,2,4.4
+15791,Weingut Besson-Strasser Zürich Fumé 2017,Vin,Vin,75cl,publish,True,2022-01-23,2,4.1
+15792,Weingut Besson-Strasser Zürich Blauer Zweigelt 2022,Vin,Vin,75cl,publish,True,2022-01-23,0,
+15793,Weingut Besson-Strasser Zürich Pinot Noir Cholfirst 2017,Vin,Vin,75cl,publish,True,2022-01-23,3,4.1
+15794,Weingut Besson-Strasser Zürich Pinot Noir Chlosterberg 2016,Vin,Vin,75cl,publish,True,2022-01-23,3,4.4
+15795,Weingut Besson-Strasser Zürich Pinot Noir Albi 2022,Vin,Vin,75cl,publish,True,2022-01-23,2,5.0
+15797,Planeta Sicilia Etna Bianco 2018,Vin,Vin,75cl,publish,True,2021-01-30,1,4.7
+15801,François Bergeret Hautes Côtes de Beaune Blanc 2018,Vin,Vin,75cl,publish,True,2022-04-13,1,4.5
+15807,Jacqueson Rully Blanc 1er Cru La Pucelle 2018,Vin,Vin,75cl,publish,True,2022-05-11,0,
+15808,Jacqueson Rully Rouge 1er Cru Les Cloux 2018,Vin,Vin,75cl,publish,True,2022-05-11,1,3.9
+15810,Le Pas de l'Escalette IGP Pays d'Hérault Les Clapas Blanc 2018,Vin,Vin,75cl,publish,True,2021-11-02,3,4.1
+15811,Domaine de la Monardière Vacqueyras Les Deux Monardes 2017,Vin,Vin,75cl,publish,True,2022-04-19,2,4.1
+15812,Philippe Nusswitz Duché d'Uzès Orénia Blanc Réserve 2018,Vin,Vin,75cl,publish,True,2021-01-30,5,4.7
+15813,Paul Ginglinger Riesling Drei Exa 2018,Vin,Vin,75cl,publish,True,2022-02-13,5,4.4
+15818,Parcé Frères Collioure Rouge Petit Gus 2018,Vin,Vin,75cl,publish,True,2021-03-13,2,4.0
+15829,Xavier Frissant Touraine Les Roses du Clos 2018,Vin,Vin,75cl,publish,True,2022-02-16,5,3.2
+15834,Domaine de Vaccelli Ajaccio Blanc Sirocco 2017,Vin,Vin,75cl,publish,True,2021-07-16,2,3.1
+15839,Domaine Sérol Côte Roannaise Les Millerands 2018,Vin,Vin,75cl,publish,True,2022-02-27,14,4.8
+15845,Château Jean Faure Saint-Emilion Grand Cru 2016,Vin,Vin,75cl,publish,True,2022-04-25,0,
+15848,Bernard Baudry Chinon Rouge Le Clos Guillot 2017,Vin,Vin,75cl,publish,True,2022-04-17,7,3.7
+15849,Bernard Baudry Chinon Rouge Les Grézeaux 2017,Vin,Vin,75cl,publish,True,2022-04-13,6,3.2
+15850,Bernard Baudry Chinon Rouge Les Granges 2018,Vin,Vin,75cl,publish,True,2022-04-13,15,3.8
+15856,Domaine de Montbourgeau Côtes du Jura Poulsard 2018,Vin,Vin,75cl,publish,True,2021-03-28,7,3.5
+15857,Domaine de Montbourgeau L'Etoile En Banode 2016,Vin,Vin,75cl,publish,True,2021-03-28,6,4.1
+15859,Domaine Saint-Nicolas Fiefs Vendéens Rouge Cuvée Jacques 2016,Vin,Vin,75cl,publish,True,2022-04-18,12,3.6
+15860,Domaine Chambeyron Côtes du Rhône 2021,Vin,Vin,75cl,publish,True,2022-10-31,15,3.4
+15861,Domaine Chambeyron Côte Rôtie L'Angéline 2017,Vin,Vin,75cl,publish,True,2022-10-31,3,4.1
+15862,Domaine Chambeyron Côte Rôtie Lancement 2021,Vin,Vin,75cl,publish,True,2022-10-31,0,
+15863,Domaine Chambeyron Côte Rôtie La Chavarine 2017,Vin,Vin,75cl,publish,True,2022-10-31,1,3.4
+15864,Domaine Chambeyron Condrieu Vernon 2018,Vin,Vin,75cl,publish,True,2022-10-31,0,
+15868,David Duband Côtes de Nuits Villages 2017,Vin,Vin,75cl,publish,True,2022-07-17,1,4.9
+15869,David Duband Morey-Saint-Denis 2021,Vin,Vin,75cl,publish,True,2022-07-17,0,
+15870,David Duband Nuits-Saint-Georges 2017,Vin,Vin,75cl,publish,True,2022-07-17,1,5.0
+15871,David Duband Vosne Romanée 2017,Vin,Vin,75cl,publish,True,2022-07-17,3,5.0
+15875,Gilbert Picq Chablis En Vaudécorse 2021,Vin,Vin,75cl,publish,True,2022-04-13,5,4.7
+15879,François Baur Pinot Noir Sang Du Dragon 2017,Vin,Vin,75cl,publish,True,2022-04-18,2,4.3
+15880,François Baur Pinot Gris Herrenweg de Turckheim 2018,Vin,Vin,75cl,publish,True,2022-04-18,3,3.3
+15881,Maurice Schoech Gewurztraminer 2018,Vin,Vin,75cl,publish,True,2022-04-19,5,4.2
+15887,Domaine Jamet Côte Rôtie Fructus Voluptas 2018,Vin,Vin,75cl,publish,True,2022-05-02,0,
+15891,Camin Larredya Jurançon Sec La Virada 2018,Vin,Vin,75cl,publish,True,2022-05-02,0,
+15892,Domaine Labranche Laffont Pacherenc du Vic-Bilh Sec 2017,Vin,Vin,75cl,publish,True,2021-04-18,2,3.5
+15895,Clos du Prieur Terrasses du Larzac 2018,Vin,Vin,75cl,publish,True,2021-04-18,6,3.6
+15910,Thevenet Quintaine Viré-Clessé La Bongran 2020,Vin,Vin,75cl,publish,True,2021-03-28,0,
+15921,"""Albert Boxler Riesling Grand Cru Sommerberg """"D"""" 2018""",Vin,Vin,75cl,publish,True,2021-01-15,2,4.8
+15922,"""Albert Boxler Riesling Grand Cru Sommerberg """"E"""" 2018""",Vin,Vin,75cl,publish,True,2021-01-15,0,
+15923,"""Albert Boxler Pinot Gris Grand Cru Sommerberg """"W"""" 2016""",Vin,Vin,75cl,publish,True,2021-01-15,0,
+15927,Domaine La Croix Belle Côtes de Thongue Rouge N°7 2021,Vin,Vin,75cl,publish,True,2022-05-17,4,3.9
+15928,Cave de Castelmaure Corbières Rouge Vigneron 2018,Vin,Vin,75cl,publish,True,2022-05-17,2,3.7
+15930,Domaine Weinbach Riesling Cuvée Colette 2018,Vin,Vin,75cl,publish,True,2021-01-15,0,
+15933,Domaine de Joy Côtes de Gascogne Blanc Moelleux Saint-André 2018,Vin,Vin,75cl,publish,True,2022-04-17,7,3.6
+15934,Domaine de Joy Côtes de Gascogne Envie de Joy 2018,Vin,Vin,75cl,publish,True,2022-04-17,3,4.1
+15940,Champagne Egly-Ouriet Grand Cru Millésimé 2008,Spiritueux,Champagne,75cl,publish,True,2021-03-02,0,
+15941,Domaine de la Jérôme Côtes du Rhône Village 201,Vin,Vin,75cl,publish,True,2022-02-12,14,5.0
+15944,Domaine Weinbach Gewurztraminer Cuvée Théo 2018,Vin,Vin,75cl,publish,True,2021-01-15,1,3.2
+15945,Domaine Weinbach Riesling Grand Cru Schlossberg Cuvée Ste Catherine 2018,Vin,Vin,75cl,publish,True,2021-01-15,3,3.2
+15946,Domaine de l'Idylle Savoie Mondeuse Le Tithonien 2018,Vin,Vin,75cl,publish,True,2022-02-28,1,4.8
+15949,Domaine de l'Idylle Roussette de Savoie Anne de Chypre 2018,Vin,Vin,75cl,publish,True,2022-02-28,5,3.8
+15951,Jacqueson Rully Rouge 1er Cru Les Preaux 2018,Vin,Vin,75cl,publish,True,2021-05-16,5,4.0
+15952,Jacqueson Rully Rouge Les Chaponnières 2018,Vin,Vin,75cl,publish,True,2022-05-11,5,5.0
+15953,Château de Vaudieu Châteauneuf-du-Pape Rouge 2015,Vin,Vin,75cl,publish,True,2022-02-12,0,
+15958,Château Turcaud Bordeaux Rouge 2016,Vin,Vin,75cl,publish,True,2022-06-02,10,3.3
+15966,Oratoire Saint Martin Cairanne Rouge Réserve des Seigneurs 2021,Vin,Vin,75cl,publish,True,2022-02-12,14,4.2
+15967,Oratoire Saint Martin Cairanne Rouge Haut Coustias 2016,Vin,Vin,75cl,publish,True,2022-02-12,5,4.3
+16003,Triennes IGP Méditerranée Rouge Merlot 2016,Vin,Vin,75cl,publish,True,2021-02-15,5,4.3
+16004,Château du Couvent Pomerol 2017,Vin,Vin,75cl,publish,True,2022-06-07,2,4.5
+16005,Château Lafont Menaut Pessac-Leognan Rouge 2021,Vin,Vin,75cl,publish,True,2022-06-07,5,3.8
+16010,François Baur Riesling Grand Cru Brand Clos De La Treille 2017,Vin,Vin,75cl,publish,True,2022-04-18,2,3.6
+16011,Nouvelle-Zélande Marlborough Momo Pinot Noir 2016,Vin,Vin,75cl,publish,True,2022-09-01,6,3.6
+16013,Rimauresq Côtes de Provence Blanc Cru Classé 2019,Vin,Vin,75cl,publish,True,2022-02-12,13,3.0
+16014,"""Rimauresq Côtes de Provence Rouge Cru Classé """"R"""" 2017""",Vin,Vin,75cl,publish,True,2022-02-12,2,4.4
+16022,Nouvelle-Zélande Marlborough Momo Sauvignon Blanc 2018,Vin,Vin,75cl,publish,True,2022-09-01,10,4.2
+16023,Domaine Montrose Côtes de Thongue Rouge 2018,Vin,Vin,75cl,publish,True,2022-02-15,6,5.0
+16024,Domaine Montrose Côtes de Thongue Rosé 2019,Vin,Vin,75cl,publish,True,2022-02-15,3,4.1
+16028,Clos du Mont-Olivet Côtes-du-Rhône Blanc 2019,Vin,Vin,75cl,publish,True,2021-05-16,3,3.7
+16029,Clos du Mont-Olivet Côtes-du-Rhône Vieilles Vignes 2018,Vin,Vin,75cl,publish,True,2022-02-12,3,4.6
+16030,Clos du Mont-Olivet Châteauneuf-du-Pape Blanc 2019,Vin,Vin,75cl,publish,True,2022-02-12,2,4.0
+16031,Clos du Mont-Olivet Vins de Pays du Gard Rive Droite 2018,Vin,Vin,75cl,publish,True,2022-01-18,7,3.9
+16034,Clos du Mont-Olivet Châteauneuf-du-Pape 2007,Vin,Vin,75cl,publish,True,2022-09-25,3,3.7
+16037,Saumaize-Michelin Pouilly-Fuissé Vignes Blanches 2018,Vin,Vin,75cl,publish,True,2022-05-11,0,
+16038,Saumaize-Michelin Saint-Véran 2018,Vin,Vin,75cl,publish,True,2022-05-11,2,3.9
+16039,Mourgues du Grès Costières de Nîmes Galets Dorés 2019,Vin,Vin,75cl,publish,True,2022-02-12,7,3.4
+16041,Pierre Gaillard Côte Rôtie 2018,Vin,Vin,75cl,publish,True,2022-02-12,2,3.8
+16042,Pierre Gaillard Cornas 2017,Vin,Vin,75cl,publish,True,2022-02-12,3,3.0
+16043,Pierre Gaillard Saint-Joseph Rouge 2018,Vin,Vin,75cl,publish,True,2022-02-12,2,4.2
+16044,Pierre Gaillard Saint-Joseph Rouge Clos de Cuminaille 2018,Vin,Vin,75cl,publish,True,2022-02-12,2,3.1
+16045,Jeanne Gaillard IGP Collines Rhodaniennes Syrah Terre de Mandrin 2018,Vin,Vin,75cl,publish,True,2022-02-12,4,3.3
+16046,Domaine de La Tour Du Bon Bandol Rouge Saint Ferréol 2005,Vin,Vin,75cl,publish,True,2022-01-18,0,
+16047,Philippe Nusswitz Duché d'Uzès Orénia Blanc 2018,Vin,Vin,75cl,publish,True,2022-05-03,5,3.5
+16053,Domaine Pellé Menetou Salon Blanc Le Carroir 2018,Vin,Vin,75cl,publish,True,2022-04-17,2,3.5
+16056,Domaine Pellé Sancerre Blanc La Croix Au Garde 2018,Vin,Vin,75cl,publish,True,2022-04-17,2,4.7
+16057,Domaine Pellé Sancerre Rouge La Croix Au Garde 2021,Vin,Vin,75cl,publish,True,2022-04-17,3,4.8
+16062,Domaine Brintet Mercurey Blanc Vieilles Vignes 2018,Vin,Vin,75cl,publish,True,2022-05-15,2,4.3
+16063,Domaine Brintet Mercurey Rouge Vieilles Vignes 2018,Vin,Vin,75cl,publish,True,2022-05-15,4,4.1
+16065,Domaine Hauvette Les Baux de Provence Cornaline 2014,Vin,Vin,75cl,publish,True,2022-02-28,3,3.9
+16066,Domaine Hauvette Les Baux de Provence Amethyste 2021,Vin,Vin,75cl,publish,True,2022-02-28,0,
+16067,Domaine Hauvette IGP Alpilles Dolia 2013,Vin,Vin,75cl,publish,True,2022-02-22,3,5.0
+16068,Domaine Hauvette IGP Alpilles Jaspe 2021,Vin,Vin,75cl,publish,True,2022-02-22,0,
+16069,Plateau des Chênes Lirac 2015,Vin,Vin,75cl,publish,True,2022-02-12,10,4.9
+16071,Clos du Mont-Olivet Châteauneuf-du-Pape 2018,Vin,Vin,75cl,publish,True,2022-01-18,1,3.4
+16072,Clos du Mont-Olivet Lirac Rosé Farel 2019,Vin,Vin,75cl,publish,True,2022-04-19,2,4.6
+16077,Domaine Giudicelli Patrimonio Rouge 2022,Vin,Vin,75cl,publish,True,2021-07-24,1,3.5
+16081,Pierre Martin Sancerre Les Monts Damnés 2018,Vin,Vin,75cl,publish,True,2022-04-17,2,4.8
+16093,Planeta Sicilia Etna Rosso 2018,Vin,Vin,75cl,publish,True,2022-02-13,2,4.4
+16094,Planeta Sicilia Noto Santa Cecilia 2022,Vin,Vin,75cl,publish,True,2021-01-30,3,3.8
+16096,Planeta Sicilia Eruzione 1614 2021,Vin,Vin,75cl,publish,True,2021-07-26,3,4.4
+16097,Parcé Frères IGP Pays d'Oc Zoé Viognier 2019,Vin,Vin,75cl,publish,True,2022-02-20,1,3.0
+16119,Albert Mann Riesling Grand Cru Schlossberg 2018,Vin,Vin,75cl,publish,True,2022-04-17,0,
+16120,Paul Ginglinger Muscat Caroline 2018,Vin,Vin,75cl,publish,True,2022-02-13,1,3.6
+16121,Albert Mann Riesling Cuvée Albert 2021,Vin,Vin,75cl,publish,True,2021-01-31,0,
+16124,Ollieux Romanis Corbières Boutenac Atal Sia 2021,Vin,Vin,75cl,publish,True,2022-02-14,2,3.4
+16129,Decelle-Villa Nuits-Saint-Georges Rouge 2016,Vin,Vin,75cl,publish,True,2022-10-09,0,
+16130,Decelle-Villa Meursault 2018,Vin,Vin,75cl,publish,True,2022-10-09,3,4.7
+16131,Decelle-Villa Savigny-Lès-Beaune Blanc 2018,Vin,Vin,75cl,publish,True,2022-10-09,0,
+16132,Domaine de Montgilet Vin de France Grolleau 2019,Vin,Vin,75cl,publish,True,2022-04-18,11,3.1
+16133,Borie La Vitarèle Pays d'Hérault Les Cigales 2019,Vin,Vin,75cl,publish,True,2021-05-16,3,4.6
+16135,Mouthes Le Bihan Côtes de Duras L'Aimé Chai 2020,Vin,Vin,75cl,publish,True,2022-04-25,1,3.1
+16138,Camin Larredya Jurançon Moelleux Costat Darrer 2018,Vin,Vin,75cl,publish,True,2022-04-18,2,3.4
+16144,Château Simone Palette Blanc 2017,Vin,Vin,75cl,publish,True,2022-03-10,3,3.4
+16146,Château de la Selve Coteaux de l'Ardèche Blanc Saint-Régis Blanc 2019,Vin,Vin,75cl,publish,True,2022-10-09,2,3.8
+16147,Château de la Selve Vin de France Petite Selve 2019,Vin,Vin,75cl,publish,True,2021-03-07,5,5.0
+16148,Château De La Selve IGP Coteaux de l'Ardèche Maguelonne Rosé 2019,Vin,Vin,75cl,publish,True,2022-05-03,8,4.6
+16149,Triennes IGP Méditerranée Rosé 2019,Vin,Vin,75cl,publish,True,2022-05-03,16,4.2
+16151,Catherine et Claude Maréchal Bourgogne Aligoté 2018,Vin,Vin,75cl,publish,True,2022-04-13,2,3.0
+16152,Catherine et Claude Maréchal Pommard La Chanière 2017,Vin,Vin,75cl,publish,True,2022-02-22,3,3.7
+16153,Château de Cazeneuve Pic Saint-Loup Le Sang Du Calvaire 2017,Vin,Vin,75cl,publish,True,2022-02-28,2,4.2
+16154,Château de Cazeneuve Pic Saint-Loup Le Roc Des Mates 2017,Vin,Vin,75cl,publish,True,2022-02-28,2,4.4
+16155,Domaine La Croix Belle Côtes de Thongue Blanc N°7 2018,Vin,Vin,75cl,publish,True,2022-05-17,10,3.9
+16159,Domaine La Croix Belle Côtes de Thongue Rosé Les Grillons 2019,Vin,Vin,75cl,publish,True,2021-04-26,5,4.9
+16160,Domaine de l'Hortus Pic Saint-Loup La Bergerie Rosé 2019,Vin,Vin,75cl,publish,True,2022-02-14,3,4.9
+16166,Domaine de l'Hortus Pic Saint-Loup La Grande Cuvée 2018,Vin,Vin,75cl,publish,True,2022-02-14,4,3.6
+16180,Rimauresq Côtes de Provence Cru Classé Rosé 2019,Vin,Vin,75cl,publish,True,2022-02-12,4,4.7
+16186,Alphonse Mellot Sancerre Blanc La Moussière 2018,Vin,Vin,75cl,publish,True,2022-04-13,1,4.2
+16189,Le Pas de l'Escalette Languedoc Les Petits Pas 2019,Vin,Vin,75cl,publish,True,2022-02-15,1,4.7
+16190,Le Pas de l'Escalette Terrasses du Larzac Les Clapas Rouge 2018,Vin,Vin,75cl,publish,True,2022-02-15,2,4.3
+16191,Le Pas de l'Escalette Coteaux du Languedoc Ze Rozé 2019,Vin,Vin,75cl,publish,True,2022-02-15,3,5.0
+16192,Le Pas de l'Escalette Terrasses du Larzac Le Grand Pas 2018,Vin,Vin,75cl,publish,True,2022-11-26,3,3.3
+16209,Maurel Cabardès Tradition 2017,Vin,Vin,75cl,publish,True,2022-02-14,6,3.6
+16210,Maurel Pays d'Oc Chardonnay 2019,Vin,Vin,75cl,publish,True,2022-02-14,1,4.1
+16211,Maurel Pays d'Oc Chenin-Colombard 2019,Vin,Vin,75cl,publish,True,2022-02-14,8,3.0
+16213,Maurel Pays d'Oc Syrah 2019,Vin,Vin,75cl,publish,True,2021-03-15,2,4.0
+16229,Domaine Saint-Nicolas Fiefs Vendéens Rouge Reflets 2018,Vin,Vin,75cl,publish,True,2022-04-18,16,3.5
+16230,Domaine Saint-Nicolas Vin de France Blanc Les Clous 2019,Vin,Vin,75cl,publish,True,2022-07-20,8,3.8
+16237,Elian Daros Côtes du Marmandais Clos Baquey 2015,Vin,Vin,75cl,publish,True,2022-02-13,0,
+16238,Elian Daros Côtes du Marmandais Chante Coucou 2022,Vin,Vin,75cl,publish,True,2022-02-13,2,3.7
+16239,Château Plaisance Fronton Rosé 2019,Vin,Vin,75cl,publish,True,2022-04-17,2,3.4
+16244,Domaine Sérol Côte Roannaise Les Originelles 2019,Vin,Vin,75cl,publish,True,2022-02-27,8,3.7
+16246,Domaine de La Tour Du Bon Bandol Blanc 2019,Vin,Vin,75cl,publish,True,2022-02-28,7,4.9
+16247,Borie de Maurel Minervois Rouge Maxime 2003,Vin,Vin,75cl,publish,True,2021-09-10,1,4.3
+16255,Château Ollieux Romanis Corbières Rosé Classique 2019,Vin,Vin,75cl,publish,True,2022-05-03,8,3.8
+16256,Château de La Liquière Faugères Les Amandiers Rosé 2019,Vin,Vin,75cl,publish,True,2022-02-15,6,3.5
+16261,Bernard Baudry Chinon Blanc 2018,Vin,Vin,75cl,publish,True,2022-04-17,2,3.0
+16262,Bernard Baudry Chinon Blanc La Croix Boissée 2018,Vin,Vin,75cl,publish,True,2022-04-17,1,4.1
+16263,Château de La Liquière Faugères Les Amandiers Rouge 2019,Vin,Vin,75cl,publish,True,2022-02-15,4,3.9
+16264,Château de La Liquière Faugères L'Ampoule 2019,Vin,Vin,75cl,publish,True,2021-05-03,8,3.3
+16265,Château de La Liquière Languedoc Blanc Les Amandiers 2019,Vin,Vin,75cl,publish,True,2022-02-15,3,3.3
+16269,Argentine Mendoza Alamos Chardonnay 2019,Vin,Vin,75cl,publish,True,2022-02-16,3,3.5
+16273,Borie de Maurel Minervois Rouge Esprit d'Automne 2019,Vin,Vin,75cl,publish,True,2021-09-10,8,3.6
+16274,Mourgues du Grès Costières de Nîmes Capitelles Rosé 2018,Vin,Vin,75cl,publish,True,2022-05-03,3,3.7
+16275,Mourgues du Grès Costières de Nîmes Galets Rosés 2019,Vin,Vin,75cl,publish,True,2022-02-12,5,4.5
+16276,Cave de Castelmaure Corbières Rouge Grande Cuvée 2021,Vin,Vin,75cl,publish,True,2022-05-17,4,3.4
+16277,Cave de Castelmaure Corbières Rouge N°3 2017,Vin,Vin,75cl,publish,True,2022-05-17,5,3.9
+16280,Marcel Richaud Cairanne Rouge L'Ebrescade 2017,Vin,Vin,75cl,publish,True,2022-05-17,3,4.0
+16281,Marcel Richaud Cairanne Rouge 2018,Vin,Vin,75cl,publish,True,2022-05-17,11,4.6
+16283,Domaine Rouge Garance Côtes du Rhône Feuille de Garance 2019,Vin,Vin,75cl,publish,True,2022-05-17,0,
+16289,Tempier Bandol Rosé 2019,Vin,Vin,75cl,publish,True,2022-05-04,2,3.4
+16292,Philippe Nusswitz Duché d'Uzès Orénia Rosé 2019,Vin,Vin,75cl,publish,True,2022-05-03,2,3.2
+16295,Moulin de Gassac IGP Pays d'Hérault Guilhem Rosé 2019,Vin,Vin,75cl,publish,True,2022-02-15,8,3.6
+16296,"""Rimauresq Côtes de Provence Blanc Cru Classé """"R"""" 2019""",Vin,Vin,75cl,publish,True,2022-02-12,4,4.3
+16304,Philippe Nusswitz IGP Cévènnes Rosé O Pale 2019,Vin,Vin,75cl,publish,True,2021-01-30,16,3.7
+16305,Domaine Bulliat Beaujolais Blanc 2019,Vin,Vin,75cl,publish,True,2022-10-09,3,4.3
+16306,Domaine Bulliat Chiroubles Cuvée Félix 2019,Vin,Vin,75cl,publish,True,2022-10-09,1,3.4
+16307,Domaine Bulliat Morgon Le Colombier 2019,Vin,Vin,75cl,publish,True,2022-02-27,2,3.0
+16317,Domaine Saint-Denis Bourgogne Rouge Clos de la Coque 2018,Vin,Vin,75cl,publish,True,2022-02-20,6,4.2
+16318,Mourgues du Grès Costières de Nîmes Galets Rouges 2019,Vin,Vin,75cl,publish,True,2022-02-12,5,4.9
+16319,Mourgues du Grès Costières de Nîmes Terre de Feu 2017,Vin,Vin,75cl,publish,True,2022-02-12,3,3.1
+16320,Mourgues du Grès IGP Pont du Gard Terre d'Argence 2018,Vin,Vin,75cl,publish,True,2022-02-12,2,3.6
+16322,Moulin de Gassac IGP Pays d'Hérault Guilhem Rouge 2019,Vin,Vin,75cl,publish,True,2022-02-15,4,4.4
+16323,Borie La Vitarèle Languedoc Blanc Le Grand Mayol 2019,Vin,Vin,75cl,publish,True,2021-04-06,13,4.7
+16324,Cosse Maisonneuve Cahors Solis 2018,Vin,Vin,75cl,publish,True,2022-04-17,1,4.2
+16326,Camin Larredya Jurançon Moelleux Au Capcéu 2018,Vin,Vin,75cl,publish,True,2021-04-18,0,
+16328,Parcé Frères Banyuls Rimage 2018,Vin,Vin,75cl,publish,True,2022-09-13,2,3.9
+16330,Château de Cazeneuve Val de Montferrand Rouge Caza Sorix 2019,Vin,Vin,75cl,publish,True,2022-02-28,4,4.0
+16342,Château Turcaud Bordeaux Rosé 2019,Vin,Vin,75cl,publish,True,2022-05-03,2,4.2
+16416,Gilles Robin Crozes-Hermitage Rouge Papillon 2019,Vin,Vin,75cl,publish,True,2022-02-12,3,3.6
+16449,Pierre Gaillard Saint-Joseph Blanc 2019,Vin,Vin,75cl,publish,True,2022-02-12,3,4.2
+16462,Rimauresq Côtes de Provence Rouge Cru Classé 2017,Vin,Vin,75cl,publish,True,2022-02-12,2,4.1
+16472,Domaine de Vaccelli AOP Ajaccio Rouge Granit 174 2021,Vin,Vin,75cl,publish,True,2021-04-17,0,
+16497,Pierre Martin Sancerre Chavignol Blanc 2019,Vin,Vin,75cl,publish,True,2022-02-16,7,4.6
+16498,Mourgues du Grès Costières de Nîmes Terre d'Argence 2017,Vin,Vin,75cl,publish,True,2022-02-12,3,3.1
+16501,Domaine de La Tour Du Bon Bandol Rouge 2018,Vin,Vin,75cl,publish,True,2022-02-28,4,4.0
+16504,Emile Boeckel Sylvaner Vieilles Vignes 2019,Vin,Vin,75cl,publish,True,2022-02-13,0,
+16505,Emile Boeckel Riesling Grand Cru Wiebelsberg 2022,Vin,Vin,75cl,publish,True,2022-02-13,1,4.0
+16513,Domaine Schoenheitz Riesling Herrenreben 2018,Vin,Vin,75cl,publish,True,2022-04-17,1,4.8
+16515,Château Turcaud Bordeaux Rouge Cuvée Majeure 2018,Vin,Vin,75cl,publish,True,2022-06-02,8,4.2
+16525,Bernard Baudry Chinon Rouge La Croix Boissée 2017,Vin,Vin,75cl,publish,True,2022-04-17,0,
+16527,Domaine Schoenheitz Pinot Noir Tradition 2019,Vin,Vin,75cl,publish,True,2022-04-17,3,4.5
+16529,Château de La Liquière Faugères Cistus Blanc 2019,Vin,Vin,75cl,publish,True,2022-02-15,3,3.4
+16537,Domaine Bulliat Morgon Amphore Cou de Jus 2019,Vin,Vin,75cl,publish,True,2022-02-27,7,3.6
+16539,Thevenet Quintaine Viré-Clessé Emilian Gillet 2021,Vin,Vin,75cl,publish,True,2021-03-28,2,3.4
+16540,Paul Ginglinger Riesling Grand Cru Pfersigberg 2018,Vin,Vin,75cl,publish,True,2022-04-18,2,3.8
+16553,Domaine de La Tour Du Bon Bandol Rosé 2019,Vin,Vin,75cl,publish,True,2022-02-28,2,4.7
+16560,Borie La Vitarèle Saint-Chinian Les Terres Blanches 2019,Vin,Vin,75cl,publish,True,2022-02-15,4,4.6
+16564,Paul Ginglinger Pinot Blanc 2017,Vin,Vin,75cl,publish,True,2022-04-19,1,4.7
+16565,Domaine Giudicelli Vin de France Corail Rouge 2019,Vin,Vin,75cl,publish,True,2021-07-24,13,3.1
+16567,Domaine Augustin Collioure Blanc Adéodat 2019,Vin,Vin,75cl,publish,True,2022-02-20,1,4.4
+16578,Domaine de La Tour Du Bon Bandol Rouge Saint Ferréol 2018,Vin,Vin,75cl,publish,True,2022-02-28,0,
+16580,Domaine Giudicelli Patrimonio Blanc 2019,Vin,Vin,75cl,publish,True,2021-07-24,3,4.1
+16585,Xavier Frissant Touraine Sauvignon 2019,Vin,Vin,75cl,publish,True,2022-02-16,2,4.5
+16586,Château Turcaud Entre-Deux-Mers 2019,Vin,Vin,75cl,publish,True,2022-06-02,2,4.8
+19814,Pierre Jean Villa IGP Collines Rhodaniennes Gamine 2018,Vin,Vin,75cl,publish,True,2022-02-09,4,3.2
+19815,Pierre Jean Villa Côte Rôtie Carmina 2017,Vin,Vin,75cl,publish,True,2022-02-12,1,3.9
+19816,Clos du Mont-Olivet Châteauneuf-du-Pape Cuvée du Papet 2018,Vin,Vin,75cl,publish,True,2022-02-12,0,
+19820,Tempier Bandol Migoua 2021,Vin,Vin,75cl,publish,True,2022-11-26,0,
+19821,Tempier Bandol Tourtine 2017,Vin,Vin,75cl,publish,True,2022-11-26,0,
+19822,Tempier Bandol Cabassaou 2017,Vin,Vin,75cl,publish,True,2022-11-26,1,3.9
+30000,"Panier So Jennie Blanc Dry, vin effervescent sans alcool-75cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30001,"L’effervescent de prestige O,O% – Rosé-75cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30002,"Le Blanc 0,0% d'alcool-75cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,5,4.4
+30003,"Le Rosé 0,0% d'alcool-75cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,3,3.5
+30004,American Malt-70cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30005,Italian Spritz-70cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30006,Pink London Spirit-70cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30007,Amaretti-70cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30008,Apéritif sans alcool orange amère et plantes aromatiques-70cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30009,Spiritueux sans alcool Spritz - Nona-20cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,3,4.3
+30010,Nona Spritz-20cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30011,Nona Ginger-20cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,5,4.6
+30012,NONA June-20cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,16,3.1
+30013,"JNPR N°3, le botanique, spiritueux sans alcool-70cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30014,"JNPR, N° 2, spiritueux premium sans alcool-70cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30015,"JNPR n°1, Spirits-70cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30016,BTTR n°1-70cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30017,Grove 42 - Agrumes-70cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30018,Garden 108 - Aux herbes-70cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30019,Spice 94 - Aromatique-70cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30020,Brut gingembre-40cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,3,3.1
+30021,Concentré de gingembre biologique - 700 ml-70cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30022,Concentré de gingembre biologique - 500 ml-70cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30023,"Bellini Canella, sans alcool-75cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,5,3.1
+30024,"Lyre’s, Classico-75cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,15,3.7
+30025,"Nozeco, Édition spéciale, Spritz sans alcool-75cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,3,4.6
+30026,"Pétillant de pomme, sans alcool-75cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,3,3.2
+30027,"Pierre Chavin, Le Petit Étoilé, Profil rosé-75cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,4,4.9
+30028,"Pierre Chavin, Le Petit Étoilé, Profil chardonnay effervescent-75cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,16,4.2
+30029,"Naked, bière sans alcool-33cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,4,3.2
+30030,Le Merlot sans alcool-75cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,3,3.4
+30031,"Pierre Chavin, Pierre Zéro, Merlot-75cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,7,3.0
+30032,"Pierre Chavin, Le Petit Étoilé, Profil chardonnay-75cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,4,4.0
+30033,le Chardonnay sans alcool-75cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,6,3.4
+30034,le Rosé pétillant sans alcool-75cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,5,4.1
+30035,Chinotto-75cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,4,4.3
+30036,Martini Floreale-75cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,4,3.6
+30037,L’aperitivo-75cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,4,3.9
+30038,"Archibald French Tonic Gentiane & Baie de Genièvre, 1L-100cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,4,4.6
+30039,"Le Schorle citron jaune, citron vert et gingembre 33 cl-33cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,5,4.4
+30040,Le Schorle orange affriolante-33cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,4,3.3
+30041,Le Schorle la menthe fougueuse-33cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,4,4.9
+30042,ChariTea green-33cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,4,3.9
+30043,Baby Jen – Demi Bouteille-37cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,4,5.0
+30044,Apéritif sans alcool fleur de sureau et bergamote-70cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,0,
+30045,"Santero, Bellini sans alcool-75cl",Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,4,3.6
+30046,le Rosé sans alcool-75cl,Sans Alcool,Sans Alcool,0,publish,True,2023-04-12,5,3.0
