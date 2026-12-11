@@ -45,6 +45,10 @@ python -m http.server 8000
 
 Ouvrir ensuite `http://localhost:8000/dashboard/`. Les filtres de période et de segment pilotent les vues de la version HTML.
 
+## Publier le tableau HTML
+
+Le workflow `.github/workflows/pages.yml` régénère `dashboard/data.js` à partir de la base SQLite, puis publie le contenu du dossier `dashboard/` avec GitHub Pages. Il se lance après un changement pertinent sur `main` ou manuellement depuis l’onglet **Actions**. Pour le premier déploiement, sélectionner **GitHub Actions** comme source dans **Settings > Pages**. Le site sera public, car le dépôt est public; toute personne ayant son URL pourra consulter le tableau et les données qu’il charge.
+
 ## Actualiser le rapport Power BI
 
 Le modèle utilise une table de faits au grain SKU-mois, reliée à `DimProduct` par `SKU` et à `DimDate` par `Date`. Pour une actualisation directe depuis SQLite :
