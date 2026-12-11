@@ -1,18 +1,24 @@
-# Bottleneck — Pilotage de la performance commerciale
+# BottleNeck — Pilotage de la performance commerciale
 
-Projet OpenClassrooms P9 : préparer les données BottleNeck, documenter la méthode d’accès et fournir un tableau de bord de pilotage avec des recommandations commerciales.
+Projet OpenClassrooms P9 : comparer les solutions d’accès aux données, préparer la base BottleNeck et construire un tableau de bord opérationnel avec des recommandations commerciales.
 
-## Livrables
+## Livrables du dépôt
 
-- `deliverables/Bell_Steve_1_rapport_122026.pdf` — rapport documenté sur les modes d’accès, les données, les KPI et les recommandations.
+- `deliverables/Bell_Steve_1_rapport_122026.pdf` — rapport d’analyse prêt à relire.
 - `deliverables/Bell_Steve_1_rapport_122026.docx` — version modifiable du rapport.
-- `dashboard/index.html` — tableau de bord interactif; ses données sont générées par le script de préparation.
-- `powerbi/Mesures_DAX.dax` et `powerbi/Requete_FactPerformance.m` — mesures et requête de préparation pour la réalisation du rapport dans Power BI Desktop.
-- `data/processed/` — tables nettoyées et agrégats utilisés par les visuels.
+- `powerbi/p9PowerBi.pbix` — rapport Power BI Desktop.
+- `dashboard/index.html` — version HTML interactive complémentaire, alimentée par les fichiers générés.
+- `powerbi/Mesures_DAX.dax` — mesures du modèle, avec variantes texte réservées aux cartes.
+- `powerbi/Requete_FactPerformance.m` — requête Power Query pour l’import ODBC SQLite.
+- `data/processed/` — tables CSV préparées pour le modèle et l’analyse.
 
-## Reproduire les exports
+Le rapport Power BI comporte les pages **Vue générale**, **Produits & segments** et **Prix, stocks & promotions**. La version HTML est un prototype distinct avec quatre vues. Pour la remise OpenClassrooms, le fichier `.pbix` doit rester la version de référence.
 
-Python 3.10 ou plus récent suffit pour préparer les fichiers CSV et le jeu de données du tableau de bord. Pour régénérer aussi le rapport, installer les dépendances :
+La mission demande au moins trois recommandations business dans le tableau de bord. Vérifier que la page **Vue générale** du PBIX affiche clairement les recommandations sur le portefeuille Vin, le développement progressif du sans alcool et l’évaluation des promotions par test contrôlé. Les mêmes recommandations sont détaillées dans le rapport et dans le prototype HTML.
+
+## Régénérer les données et le rapport
+
+Python 3.10 ou plus récent suffit pour préparer les fichiers. Depuis la racine du dépôt :
 
 ```bash
 python -m pip install -r requirements.txt
@@ -20,46 +26,51 @@ python scripts/prepare_data.py
 python scripts/build_report.py
 ```
 
-La génération du PDF requiert aussi LibreOffice. Le script détecte automatiquement son emplacement habituel sous Windows et cherche `soffice` dans le `PATH`.
-
-Si LibreOffice est installé dans un autre dossier, indique son exécutable avant de lancer le script :
+La génération du PDF requiert LibreOffice. Le script détecte `soffice` dans le `PATH` ainsi que les emplacements habituels sous Windows. Si LibreOffice est installé ailleurs, indique son exécutable dans PowerShell :
 
 ```powershell
 $env:SOFFICE_PATH = "C:\Program Files\LibreOffice\program\soffice.exe"
 python scripts/build_report.py
 ```
 
-Le script lit `data/source/Bottleneck.db`, garde les mois du 1er octobre 2022 au 30 septembre 2023 et produit les tables de faits, les dimensions date et produit, puis les données du tableau de bord.
+Le script lit `data/source/Bottleneck.db`, conserve la période du 1er octobre 2022 au 30 septembre 2023 et régénère les tables de faits, les dimensions date et produit, le JSON de synthèse, le jeu de données JavaScript du tableau HTML et le rapport PDF/DOCX. Les deux fichiers JSON/JavaScript sont des sorties générées et ne sont pas suivis dans Git.
 
-## Ouvrir le tableau de bord
+## Ouvrir la version HTML
 
-Depuis la racine du dépôt :
+Depuis la racine du dépôt, exécuter d’abord `python scripts/prepare_data.py`, puis lancer :
 
 ```bash
 python -m http.server 8000
 ```
 
-Après avoir exécuté `python scripts/prepare_data.py`, ouvrir `http://localhost:8000/dashboard/` dans un navigateur. Les filtres de période et de segment pilotent les pages « Vue générale », « Marchés & produits », « Prix & stocks » et « Promotions ».
+Ouvrir ensuite `http://localhost:8000/dashboard/`. Les filtres de période et de segment pilotent les vues de la version HTML.
 
-## Préparer la version Power BI
+## Actualiser le rapport Power BI
 
-Power BI Desktop n’est pas disponible dans l’environnement Linux qui a servi à produire ce dépôt. Le tableau HTML constitue donc la démonstration interactive immédiate; les mesures DAX, les règles de préparation et le modèle cible sont fournis pour finaliser le `.pbix` dans Power BI Desktop.
+Le modèle utilise une table de faits au grain SKU-mois, reliée à `DimProduct` par `SKU` et à `DimDate` par `Date`. Pour une actualisation directe depuis SQLite :
 
-Pour connecter directement Power BI à la base SQLite, installer un pilote ODBC SQLite 64 bits, créer un DSN nommé `Bottleneck` pointant vers `data/source/Bottleneck.db`, puis utiliser la requête M de `powerbi/Requete_FactPerformance.m`. Créer les relations décrites dans `docs/modele-et-qualite.md`, ajouter les mesures de `powerbi/Mesures_DAX.dax`, puis enregistrer le rapport sous `Bell_Steve_2_tableau_122026.pbix`.
+1. Installer un pilote ODBC SQLite 64 bits et créer un DSN nommé `Bottleneck` pointant vers `data/source/Bottleneck.db`.
+2. Ouvrir `powerbi/p9PowerBi.pbix` dans Power BI Desktop et vérifier les paramètres de source de données.
+3. Utiliser `powerbi/Requete_FactPerformance.m` pour préparer la table de faits, puis les CSV préparés pour les dimensions si nécessaire.
+4. Ajouter ou vérifier les mesures de `powerbi/Mesures_DAX.dax`.
+5. Dans le modèle, trier `DimDate[month_label]` par `DimDate[month_key]` pour que les graphiques suivent l’ordre chronologique.
+6. Après toute modification du rapport, enregistrer le PBIX dans `powerbi/p9PowerBi.pbix`.
 
-Le mode d’import avec Power Query est adapté au volume de cet export. En production, la base SQLite locale devrait être remplacée par une base SQL centralisée et un rafraîchissement planifié via une passerelle si les équipes consomment le rapport dans le service Power BI.
+Les mesures suffixées « affiché » utilisent `FORMAT` et renvoient du texte : les réserver aux cartes. Pour une carte qui affiche un suffixe abrégé (`K` ou `M`) ou arrondit le montant, remplacez son champ par la mesure texte correspondante dans la zone des champs du visuel : `CA promotionnel affiché`, `Marge promotionnelle affichée` ou `Stock fin de période affiché`. Ces mesures fournissent déjà les séparateurs français, les décimales voulues et, pour les montants, le symbole `€`. Garder les mesures numériques d’origine dans les graphiques, tris et calculs.
+
+Pour la remise, nommer le fichier tableau selon la convention de l’énoncé, par exemple `Bell_Steve_2_tableau_122026.pbix`, puis placer le rapport PDF et le PBIX dans le ZIP demandé par OpenClassrooms.
 
 ## Périmètre et précautions
 
-- Les montants sont calculés aux prix saisis dans la base; aucun taux de TVA n’est disponible pour produire un CA HT fiable.
+- Les montants utilisent les prix enregistrés; aucun taux de TVA exploitable n’est disponible pour produire un CA HT fiable.
 - La marge brute calculée ne déduit pas les frais de campagne, de transport, de stockage ou les autres charges.
-- Les promotions ne contiennent ni coût marketing ni groupe témoin : leur ROI et leur effet incrémental ne sont pas calculables avec cette base.
-- Les lignes Finance datées du 1er octobre 2023 sont exclues, conformément à la période annoncée dans la mission.
-- La base source n’était pas jointe aux fichiers de travail transmis. La copie de travail a été récupérée depuis un miroir public des ressources de P9 et doit être remplacée par l’archive officielle si son contenu diffère.
+- Les promotions ne comprennent ni budget marketing ni groupe témoin : leur ROI causal et leur effet incrémental ne sont pas calculables avec cette base.
+- Les 871 lignes Finance du 1er octobre 2023 sont exclues; le périmètre s’arrête au 30 septembre 2023.
+- La copie de la base utilisée provient d’un miroir public des ressources de P9, car elle n’était pas présente dans le dossier transmis. Vérifier qu’elle correspond exactement à l’archive officielle avant le dépôt de certification.
 
 ## Sources
 
 - Énoncé OpenClassrooms : [P9 — Améliorez les performances de l’entreprise](https://openclassrooms.edu/fr/paths/805/projects/1592/814-option-a---ameliorez-les-performances-de-l'entreprise).
 - Base et documents d’appui référencés dans l’énoncé OpenClassrooms.
-- Copie publique de la base utilisée pour reproduire le schéma et les analyses : [P9 BottleNeck — dossier base_donnees](https://github.com/Paco-Humbert/P9-Performance-Commerciale-PowerBI/tree/main/base_donnees).
+- Copie publique de la base : [P9 BottleNeck — dossier base_donnees](https://github.com/Paco-Humbert/P9-Performance-Commerciale-PowerBI/tree/main/base_donnees).
 - Documentation Microsoft : [connecteur ODBC Power Query](https://learn.microsoft.com/power-query/connectors/odbc) et [projets Power BI Desktop](https://learn.microsoft.com/power-bi/developer/projects/projects-overview).

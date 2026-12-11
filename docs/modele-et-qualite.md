@@ -20,7 +20,9 @@ La clé de `Sales` et celle de `Promo` correspondent à `Finance.Key_Finance`. L
 - **Marge brute calculée** = `Sales × (Price − Purchase_Price)` + `Sales_Offer × (Price_Offer − Purchase_Price)`.
 - **Taux de marge brute** = marge brute calculée / CA enregistré.
 - **Remise observée** = `Sales_Offer × (Price − Price_Offer)`.
-- **Couverture indicative** = stock de fin de mois / unités vendues du mois. Ce ratio n’est pas une rotation de stock comptable fondée sur le stock moyen.
+- **Couverture indicative (mois)** = stock à la dernière date du contexte / moyenne des unités vendues par mois dans la période sélectionnée. Pour une sélection d’un seul mois, le dénominateur est celui du mois. Ce ratio est un indicateur simple, pas une rotation comptable fondée sur le stock moyen.
+
+Dans `DimDate`, `month_label` doit être trié par `month_key` (format AAAAMM) pour conserver l’ordre chronologique dans Power BI. La table de dates contient une ligne par mois, au premier jour du mois.
 
 Les champs numériques utilisant une virgule décimale sont convertis en nombres. Les dates de la table Web au format jour-mois-année sont normalisées. Une quantité `Orders` vide reste manquante; elle n’est pas remplacée par zéro. Une ligne `Sales` absente est comptée comme zéro vente pour les agrégats, tout en conservant un indicateur de présence afin de rendre cette hypothèse visible.
 

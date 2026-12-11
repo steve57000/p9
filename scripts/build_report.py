@@ -376,7 +376,7 @@ def configure_document(doc):
     add_text(header, "BOTTLENECK  /  RAPPORT D’ANALYSE", 8, MUTED, True)
     footer = section.footer.paragraphs[0]
     footer.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    add_text(footer, "Steve Bell  ·  P9  ·  10 décembre 2026  ·  Page ", 8, MUTED)
+    add_text(footer, "Steve Bell  ·  P9  ·  11 décembre 2026  ·  Page ", 8, MUTED)
     set_page_field(footer)
 
 
@@ -412,7 +412,7 @@ def build_report(data):
     add_body(doc, "Périmètre des données : du 1er octobre 2022 au 30 septembre 2023. Les données d’octobre 2023 présentes dans la copie source sont exclues.", size=10, color=MUTED, before=12)
     p = doc.add_paragraph()
     p.paragraph_format.space_before = Pt(14)
-    add_text(p, "Rédigé par Steve Bell  ·  10 décembre 2026", 10, INK, True)
+    add_text(p, "Rédigé par Steve Bell  ·  11 décembre 2026", 10, INK, True)
     p = doc.add_paragraph()
     p.paragraph_format.space_before = Pt(3)
     add_text(p, "Document de travail — montants en euros, TVA non retraitée", 9, MUTED, italic=True)
@@ -434,7 +434,7 @@ def build_report(data):
     add_callout(doc, "Point de prudence", "L’export ne fournit pas de taux de TVA exploitable, de budget promotionnel ou de groupe témoin. Le rapport évite donc de présenter un CA HT ou un ROI promotionnel causal.")
 
     add_heading(doc, "1. Contexte et besoin", 1)
-    add_body(doc, "Bottleneck veut donner aux dirigeants et responsables produits une lecture quotidienne des ventes, des marges, des achats et des stocks. La note de cadrage insiste sur le suivi des hausses fournisseurs, l’analyse de la nouvelle gamme sans alcool, la performance par portefeuille et l’évaluation des promotions.")
+    add_body(doc, "Bottleneck veut donner aux dirigeants et responsables produits une lecture régulière des ventes, des marges, des achats et des stocks. La note de cadrage insiste sur le suivi des hausses fournisseurs, l’analyse de la nouvelle gamme sans alcool, la performance par portefeuille et l’évaluation des promotions.")
     add_body(doc, "Le tableau de bord doit être thématique, filtrable, lisible par des utilisateurs non techniques et permettre de suivre plusieurs KPI dans le temps. La démonstration suit une mise en situation : examiner un indicateur, isoler un segment, puis proposer une action.")
 
     # Methods
@@ -479,7 +479,7 @@ def build_report(data):
         ["Taux de marge brute", "Marge brute / CA", "Repérer une compression; comparer à mix et période identiques."],
         ["Unités vendues", "Sales + Sales_Offer", "Suivre la demande par mois et segment."],
         ["Coût d’achat moyen par SKU", "Moyenne des Purchase_Price du mois", "Moyenne simple, pas pondérée par Orders."],
-        ["Stock de fin de mois", "Somme Stock sur les lignes renseignées du mois", "Instantané de fin de mois; couverture indicative = stock / ventes du mois."],
+        ["Stock de fin de mois", "Somme Stock sur les lignes renseignées du mois", "Instantané de fin de mois; couverture indicative = stock final / ventes mensuelles moyennes du contexte."],
         ["Part promotionnelle des unités", "Sales_Offer / unités vendues", "Descriptif; ne mesure pas l’incrément causé par la promotion."],
         ["Remise observée", "Sales_Offer × (Price − Price_Offer)", "Montant théorique de remise; le coût de campagne est absent."],
     ], widths=[1.4, 2.7, 2.7], font_size=8)
@@ -526,12 +526,10 @@ def build_report(data):
     # Dashboard and close
     add_heading(doc, "7. Parcours du tableau de bord", 1)
     add_table(doc, ["Page", "Question utilisateur", "Visuels et filtres"], [
-        ["Vue générale", "Que se passe-t-il sur la période ?", "Cartes CA, marge, unités; évolution mensuelle; répartition des segments; filtres période et segment."],
-        ["Marchés & produits", "Quels segments et SKU contribuent le plus ?", "CA par segment, évolution du sans alcool, tableau de références filtrable."],
-        ["Prix & stocks", "Où la marge ou la disponibilité se tend-elle ?", "Prix d’achat et de vente moyens, stock et ventes, tableau des stocks finaux nuls."],
-        ["Promotions", "Quel volume est remisé et quelle marge reste-t-il ?", "Unités remisées, CA, marge par unité, remise pondérée et campagnes observées."],
-        ["Recommandations", "Quelle action lancer ?", "Décisions, indicateurs de suivi et trame de démonstration."],
-    ], widths=[1.3, 2.25, 3.2], font_size=8)
+        ["Vue générale", "Que se passe-t-il sur la période ?", "Cartes CA, marge, taux et unités; évolution mensuelle; segments; filtres Année et Segment; bloc de trois recommandations business."],
+        ["Produits & segments", "Quels segments et SKU contribuent le plus ?", "CA par segment, évolution du sans alcool, Top 10 et détail des références; filtres Année et Segment."],
+        ["Prix, stocks & promotions", "Comment évoluent les coûts, le stock et les ventes remisées ?", "Prix d’achat moyen et variation mensuelle, stock de fin de mois, CA et marge promotionnels, Top 10 des produits en promotion."],
+    ], widths=[1.45, 2.25, 3.05], font_size=8)
     add_heading(doc, "Mise à jour des données", 2)
     add_bullet(doc, "Déposer le nouvel export ou pointer le DSN vers la base mise à jour.")
     add_bullet(doc, "Rafraîchir les requêtes Power Query et contrôler le nombre de mois, les correspondances des clés, les types numériques et les lignes absentes.")

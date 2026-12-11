@@ -1,4 +1,4 @@
-// Ajouter ces mesures sur une table de mesures dédiée ou sur FactPerformance.
+// Mesures principales à ajouter sur une table de mesures ou sur FactPerformance.
 
 CA enregistré =
     SUM ( FactPerformance[Regular_Revenue] )
@@ -38,30 +38,37 @@ Remise observée =
 Prix d’achat moyen =
     AVERAGE ( FactPerformance[Purchase_Price] )
 
-Variation mensuelle du prix d'achat =
-VAR DateCourante = MAX ( DimDate[date] )
-VAR PrixPrecedent =
-    CALCULATE (
-        [Prix d'achat moyen],
-        REMOVEFILTERS ( DimDate ),
-        DimDate[date] = EDATE ( DateCourante, -1 )
-    )
-RETURN
-    DIVIDE (
-        [Prix d'achat moyen] - PrixPrecedent,
-        PrixPrecedent
-    )
+Variation mensuelle du prix d’achat =
+    VAR DateCourante = MAX ( DimDate[date] )
+    VAR PrixCourant =
+        CALCULATE (
+            AVERAGE ( FactPerformance[Purchase_Price] ),
+            REMOVEFILTERS ( DimDate ),
+            DimDate[date] = DateCourante
+        )
+    VAR PrixPrecedent =
+        CALCULATE (
+            AVERAGE ( FactPerformance[Purchase_Price] ),
+            REMOVEFILTERS ( DimDate ),
+            DimDate[date] = EDATE ( DateCourante, -1 )
+        )
+    RETURN
+        DIVIDE ( PrixCourant - PrixPrecedent, PrixPrecedent )
 
 Stock fin de période =
-    VAR DernierJour = MAX ( DimDate[Date] )
+    VAR DernierMois = MAX ( DimDate[date] )
     RETURN
         CALCULATE (
             SUM ( FactPerformance[Stock_EOM] ),
-            DimDate[Date] = DernierJour
+            REMOVEFILTERS ( DimDate ),
+            DimDate[date] = DernierMois
         )
 
 Couverture indicative (mois) =
-    DIVIDE ( [Stock fin de période], [Unités vendues] )
+    VAR VentesMensuellesMoyennes =
+        AVERAGEX ( VALUES ( DimDate[date] ), [Unités vendues] )
+    RETURN
+        DIVIDE ( [Stock fin de période], VentesMensuellesMoyennes )
 
 SKU avec ventes et stock nul =
     CALCULATE (
@@ -76,3 +83,13 @@ Lignes Sales absentes =
         COUNTROWS ( FactPerformance ),
         FactPerformance[Has_Sales_Record] = 0
     )
+
+// Mesures de présentation réservées aux cartes; FORMAT renvoie du texte.
+CA promotionnel affiché =
+    FORMAT ( [CA promotionnel], "#,##0.00", "fr-FR" ) & " €"
+
+Marge promotionnelle affichée =
+    FORMAT ( [Marge promotionnelle], "#,##0.00", "fr-FR" ) & " €"
+
+Stock fin de période affiché =
+    FORMAT ( [Stock fin de période], "#,##0", "fr-FR" )

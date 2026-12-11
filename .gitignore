@@ -1,7 +1,10 @@
 __pycache__/
 *.py[cod]
 dashboard/data.js
+/data/processed/dashboard.json
 .venv/
 venv/
 .DS_Store
 Thumbs.db
+/project_sources/
+/upload/
