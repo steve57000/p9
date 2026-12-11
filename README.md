@@ -14,7 +14,7 @@ Projet OpenClassrooms P9 : comparer les solutions d’accès aux données, prép
 
 Le rapport Power BI comporte les pages **Vue générale**, **Produits & segments** et **Prix, stocks & promotions**. La version HTML est un prototype distinct avec quatre vues. Pour la remise OpenClassrooms, le fichier `.pbix` doit rester la version de référence.
 
-La mission demande au moins trois recommandations business dans le tableau de bord. Vérifier que la page **Vue générale** du PBIX affiche clairement les recommandations sur le portefeuille Vin, le développement progressif du sans alcool et l’évaluation des promotions par test contrôlé. Les mêmes recommandations sont détaillées dans le rapport et dans le prototype HTML.
+La mission demande au moins trois recommandations business dans le tableau de bord. Avant la remise, vérifier dans le PBIX que la page **Vue générale** affiche clairement les recommandations sur le portefeuille Vin, le développement progressif du sans alcool et l’évaluation des promotions par test contrôlé. Sur **Produits & segments**, un Top 10 est présent; un Bottom 10 permettrait aussi de repérer les références à examiner. Sur **Prix, stocks & promotions**, garder `month_label` trié par `month_key` et, si la couverture est affichée, la nommer « couverture indicative » : le stock est un instantané de fin de mois et ne permet pas de calculer une rotation comptable fondée sur le stock moyen. Le champ de taxe indique un statut, pas un taux de TVA; ne pas présenter le CA comme HT sans règle de taxe validée. Les mêmes recommandations et limites sont détaillées dans le rapport et dans le prototype HTML.
 
 ## Régénérer les données et le rapport
 
